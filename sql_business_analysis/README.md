@@ -354,253 +354,121 @@ Q2 mide cuánto cayeron las Ventas Netas, qué efectos pesan a nivel empresa y c
 <br>
 </details>
 
-#### ├─ 🔹 Q2 — Descomposición de la variación de Ventas Netas: ¿Qué factores explican la caída y dónde se concentra el deterioro?
+#### ├─ 🔹 Q3 — Descomposición del Ticket Comercial, Carrito y Clientes: ¿Por qué cae la facturación por pedido?  
 
 <details>
-<summary><strong>Ver desarrollo de Q2</strong></summary>
+<summary><strong>Ver desarrollo de Q3</strong></summary>
 
 <br>
 
 #### 🔹 Síntesis ejecutiva
 
-Las **Ventas Netas cayeron $634,8 M (−38,85 %)** entre 2025 y 2026. El deterioro se concentra en las combinaciones que ya se vendían en 2025: sus ventas disminuyeron **$765,1 M (−46,83 %)**. El principal factor fue la caída del 37,63 % de las unidades continuas (efecto Volumen, −$614,9 M), con un cambio de participación entre canales casi neutro (Mix de Canales, +$4,9 M), seguida por un Mix de Productos desfavorable (−$166,2 M). Precio de Lista y Descuentos se compensaron parcialmente, con un saldo favorable de $11,0 M, por lo que la caída no se explica por precios. Las combinaciones nuevas aportaron $130,5 M y amortiguaron parte de la caída.
+Entre 2025 y 2026, los pedidos crecieron un **4,30 %** (**1.581 → 1.649**), pero las Ventas Netas Comerciales cayeron un **38,85 %** (**$1.633,93 M → $999,11 M**). La explicación central está en la caída del Ticket Comercial (**−41,37 %**, de **$1.033.477** a **$605.891**), provocada por retrocesos simultáneos y de magnitud similar en las Unidades por Pedido (**UPT: −23,68 %**, de **3,00 a 2,29**) y en el Precio Unitario Promedio (**ASP Neto: −23,18 %**, de **$344.275** a **$264.456**).
 
-Por canal, Online concentró el 60,55 % de la pérdida monetaria, principalmente por su mayor participación en las ventas de 2025. Sin embargo, Físico sufrió la mayor contracción relativa: sus Ventas Netas cayeron un 54,98 %, frente al 32,62 % de Online. La diferencia también se observa en las unidades continuas, cuya caída fue del 56,87 % en Físico y del 29,78 % en Online.
-
-Por categoría, TV y Video, Telefonía y Computación explican prácticamente toda la caída neta (68,43 %, 16,48 % y 15,12 %, respectivamente), mientras que las restantes categorías se compensan entre sí. TV y Video concentra el mayor deterioro: representaba el 51,85 % de las ventas de 2025, pero sus unidades continuas cayeron más que el promedio en ambos canales y casi no tuvo combinaciones nuevas que compensaran la pérdida. En Online, además, la canasta se abarató (−7,19 %); en Físico no (+1,47 %), por lo que allí la caída responde a la pérdida de unidades. Computación Físico es el caso más crítico, con la mayor caída de ventas continuas de la tabla (−73,71 %), por una fuerte contracción de unidades (−71,78 %) y una canasta que además se abarató (−7,31 %). En contraste, Hogar Online creció (+11,50 %) sin combinaciones nuevas, y Audio Online aumentó sus ventas gracias a las combinaciones nuevas (+$64,3 M), pese a que las continuas retrocedieron.
+Este deterioro se da tanto en **Online** (**−42,95 %** de ticket, pese a ganar **+9,34 pp** de participación en pedidos y crecer **+18,10 %** en órdenes) como en **Físico** (**−36,75 %** de ticket, con caídas de **−28,82 %** en pedidos y **−44,19 %** en unidades). En la composición del carrito, los pedidos de **1 unidad** pasaron del **27,70 % al 42,15 %**, los de **3 o más unidades** cayeron del **51,17 % al 34,02 %** y los pedidos **mono-SKU** subieron del **45,35 % al 59,07 %**. Finalmente, aunque la base de clientes activos creció de **62 a 99** (**+59,68 %**), cayeron la frecuencia anual (**25,50 a 16,66** pedidos/cliente, **−34,67 %**) y la facturación por cliente (**−61,71 %**), con caídas de ticket tanto en clientes **recurrentes (−35,80 %)** como **nuevos (−50,84 %)**.
 
 <br>
 
-#### 🔸 Q2.A — Puente de Ventas Netas: Nivel Empresa
+#### 🔸 Q3.A — Descomposición del Ticket Comercial y Comportamiento por Canal (2025 vs. 2026)  
 
-[Ver Consulta SQL →](./sql_business_analysis/q2a_puente_ventas_netas_total.sql)
+[Ver Consulta SQL →](./sql_business_analysis/q3a_ticket_comercial_y_canales.sql)
 
 #### 🔹 Resultados
 
-#### Contexto operativo y financiero
-
-| Indicador               |       2025 |       2026 | Variación absoluta |  Variación % |
-| :---------------------- | ---------: | ---------: | -----------------: | -----------: |
-| **Unidades Totales**    |      4.746 |      3.778 |           **−968** | **−20,40 %** |
-| Unidades Continuas      |      4.743 |      2.958 |             −1.785 |     −37,63 % |
-| Unidades Nuevas         |          — |        820 |                  — |            — |
-| Unidades Descontinuadas |          3 |          — |                  — |            — |
-| **Ventas Brutas**       | $1.684,4 M | $1.064,0 M |      **−$620,4 M** | **−36,83 %** |
-| Tasa de Descuento       |      3,0 % |      6,1 % |            +3,1 pp |            — |
-| **Ventas Netas**        | $1.633,9 M |   $999,1 M |      **−$634,8 M** | **−38,85 %** |
-
-#### Puente de Ventas Netas Total
-
-| Efecto | Impacto 2025 → 2026 | Impacto sobre ventas 2025 |
-| :-- | --: | --: |
-| **Δ Ventas Netas** | **−$634,8 M** | **−38,85 %** |
-| Volumen | −$614,9 M | −37,63 pp |
-| Mix de Canales | +$4,9 M | +0,30 pp |
-| Mix de Productos | −$166,2 M | −10,17 pp |
-| Precio de Lista | +$37,8 M | +2,31 pp |
-| Descuentos | −$26,8 M | −1,64 pp |
-| Combinaciones Nuevas | +$130,5 M | +7,99 pp |
-| Combinaciones Descontinuadas | −$0,2 M | −0,01 pp |
-| **Impacto total** | **−$634,8 M** | **−38,85 pp** |
-
-> **Volumen:** variación global de unidades continuas (−37,63 %) aplicada a la base de 2025 de cada combinación. **Mix de Canales:** cambio de participación de cada canal en las unidades continuas, valorizado a la canasta de 2025 del canal. **Mix de Productos:** cambio de composición dentro de cada canal; la interacción entre ambos cambios se asigna a este efecto (descomposición secuencial: primero canales, luego productos). **Precio de Lista y Descuentos:** se calculan sobre las unidades continuas de 2026. **Combinaciones nuevas y descontinuadas:** ventas netas de 2026 y de 2025 de cada grupo. El impacto total concilia con la variación real de Ventas Netas.
+| Segmento | Pedidos (2025 → 2026 / Var.) | Part. Pedidos (2025 → 2026 / Δ pp) | Unidades (2025 → 2026 / Var.) | UPT (2025 → 2026 / Var.) | ASP Neto (2025 → 2026 / Var.) | Ticket Comercial (2025 → 2026 / Var.) | Ventas Netas (2025 → 2026 / Var.) | Tasa Descuento (2025 → 2026 / Δ pp) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| **Total Empresa** | 1.581 → 1.649 (+4,30 %) | 100,00 % → 100,00 % (0,00 pp) | 4.746 → 3.778 (−20,40 %) | 3,00 → 2,29 (−23,68 %) | $344.275 → $264.456 (−23,18 %) | $1.033.477 → $605.891 (−41,37 %) | $1.633,93 M → $999,11 M (−38,85 %) | 3,00 % → 6,10 % (+3,10 pp) |
+| **Online** | 1.116 → 1.318 (+18,10 %) | 70,59 % → 79,93 % (+9,34 pp) | 3.368 → 3.009 (−10,66 %) | 3,02 → 2,28 (−24,35 %) | $349.876 → $263.879 (−24,58 %) | $1.055.898 → $602.436 (−42,95 %) | $1.178,38 M → $794,01 M (−32,62 %) | 2,98 % → 6,04 % (+3,06 pp) |
+| **Físico** | 465 → 331 (−28,82 %) | 29,41 % → 20,07 % (−9,34 pp) | 1.378 → 769 (−44,19 %) | 2,96 → 2,32 (−21,60 %) | $330.584 → $266.716 (−19,32 %) | $979.667 → $619.651 (−36,75 %) | $455,55 M → $205,10 M (−54,98 %) | 3,03 % → 6,31 % (+3,29 pp) |
 
 #### 🔹 Hallazgos
 
-**1. El volumen de unidades continuas fue el principal factor de la caída**
+**1. El deterioro del Ticket responde a caídas simultáneas de UPT y ASP en ambos canales**
 
-El efecto Volumen fue de **−$614,9 M (−37,63 pp sobre las ventas de 2025)** y refleja la contracción del 37,63 % de las unidades continuas, que pasaron de 4.743 a 2.958. La caída de unidades totales fue menor (−20,40 %) porque 820 unidades provinieron de combinaciones nuevas. En conjunto, las combinaciones continuas perdieron **$765,1 M (−46,83 % de sus ventas de 2025)** por Volumen, Mix, Precio de Lista y Descuentos.
+El Ticket Comercial cayó **−41,37 %** en 2026 a nivel empresa por caídas conjuntas en **UPT (−23,68 %)** y **ASP Neto (−23,18 %)**. Aunque el volumen de pedidos creció **+4,30 %**, las unidades totales cayeron **−20,40 %** y las ventas netas **−38,85 %**. La misma dinámica se repite en **Online (−42,95 %** de ticket; UPT **−24,35 %** y ASP **−24,58 %**) y en **Físico (−36,75 %** de ticket; UPT **−21,60 %** y ASP **−19,32 %**).
 
-**2. El Mix de Productos profundizó el deterioro; el reparto entre canales casi no influyó**
+**2. Online gana participación en pedidos, pero no compensa la contracción del ticket ni la caída en Físico**
 
-El Mix de Productos fue de **−$166,2 M (−10,17 pp)**: las unidades continuas se desplazaron hacia combinaciones de menor valor unitario de referencia. El Mix de Canales fue de apenas **+$4,9 M (+0,30 pp)**: Online ganó participación en las unidades continuas y su canasta de 2025 tenía más valor por unidad que la de Físico, pero el efecto es marginal. La caída no responde al reparto entre canales.
+La participación de **Online** en los pedidos subió **+9,34 pp** (**70,59 % → 79,93 %**, con **+18,10 %** en pedidos), mientras **Físico** cayó **−28,82 %** en pedidos y **−44,19 %** en unidades, reduciendo sus ventas netas en **−54,98 %**. En **Online**, pese al crecimiento en órdenes, la caída del ticket (**−42,95 %**) y de las unidades (**−10,66 %**) llevó a una baja del **−32,62 %** en ventas netas.
 
-**3. Las combinaciones nuevas compensaron parcialmente la contracción**
+**3. El aumento de descuentos acompaña la caída del ASP, pero el motor principal es la canasta**
 
-La incorporación de nuevas combinaciones producto × canal aportó **+$130,5 M (+7,99 pp)**, y amortiguó parcialmente los efectos negativos de Volumen y Mix. Las combinaciones descontinuadas tuvieron un impacto marginal (−$0,2 M, 3 unidades).
-
-**4. Precio de Lista y Descuentos prácticamente se compensaron**
-
-El Precio de Lista aportó **+$37,8 M** y los Descuentos restaron **−$26,8 M**: un efecto neto de aproximadamente **+$11,0 M (+0,67 pp)**. La tasa de descuento pasó de 3,0 % a 6,1 %, pero su impacto es menor frente al de Volumen y Mix: la caída no responde a los precios.
+La tasa de descuento subió **+3,10 pp** a nivel empresa (**3,00 % → 6,10 %**), con incrementos similares en **Online (+3,06 pp)** y **Físico (+3,29 pp)**, en paralelo a la caída del ASP Neto (**−23,18 %** total). Como ya mostró **Q2**, el efecto neto de precio de lista y descuentos fue acotado frente al cambio en la composición de la canasta, por lo que la caída del ASP responde principalmente a lo que se compra y se vende, más que a descuentos masivos.
 
 <br>
 
-#### 🔸 Q2.B — Puente de Ventas Netas: Nivel Canal
+#### 🔸 Q3.B — Estructura del Carrito (2025 vs. 2026)  
 
-[Ver Consulta SQL →](./sql_business_analysis/q2b_puente_ventas_netas_canal.sql)
+[Ver Consulta SQL →](./sql_business_analysis/q3b_estructura_carrito.sql)
 
 #### 🔹 Resultados
 
-#### Contexto operativo y financiero por canal
-
-**Indicadores operativos y financieros**
-
-| Indicador               |                                 Online |                               Físico |
-| :---------------------- | -------------------------------------: | -----------------------------------: |
-| Unidades Totales        |           3.368 → 3.009 (**−10,66 %**) |           1.378 → 769 (**−44,19 %**) |
-| Unidades Continuas      |           3.368 → 2.365 (**−29,78 %**) |           1.375 → 593 (**−56,87 %**) |
-| Unidades Nuevas         |                                    644 |                                  176 |
-| Unidades Descontinuadas |                                      0 |                                    3 |
-| Ventas Brutas           | $1.214,64 M → $845,08 M (**−30,43 %**) | $469,77 M → $218,93 M (**−53,40 %**) |
-| Tasa de Descuento       |         2,98 % → 6,04 % (**+3,06 pp**) |       3,03 % → 6,31 % (**+3,29 pp**) |
-| Ventas Netas            | $1.178,38 M → $794,01 M (**−32,62 %**) | $455,55 M → $205,10 M (**−54,98 %**) |
-
-**Estructura de las unidades continuas**
-
-| Indicador                                            |                                   Online |                                   Físico |
-| :--------------------------------------------------- | ---------------------------------------: | ---------------------------------------: |
-| Participación en unidades continuas                  |         71,01 % → 79,95 % (**+8,94 pp**) |         28,99 % → 20,05 % (**−8,94 pp**) |
-| Valor unitario promedio de la canasta (precios 2025) | $349.876,03 → $288.992,73 (**−17,40 %**) | $331.193,79 → $293.739,93 (**−11,31 %**) |
-
-> El valor unitario promedio de la canasta se calcula con los precios netos de referencia de 2025 en ambos períodos. Su variación refleja cambios en la composición de las unidades continuas, no variaciones de precios reales. La participación explica el Mix de Canales y la canasta explica el Mix de Productos.
-
-#### Puente de Ventas Netas por Canal
-
-| Efecto                        |         Online |         Físico |
-| :---------------------------- | -------------: | -------------: |
-| **Δ Ventas Netas**            | **−$384,37 M** | **−$250,44 M** |
-| Volumen                       |     −$443,48 M |     −$171,38 M |
-| Mix de Canales                |      +$92,55 M |      −$87,61 M |
-| Mix de Productos              |     −$143,99 M |      −$22,21 M |
-| Precio de Lista               |      +$30,24 M |       +$7,55 M |
-| Descuentos                    |      −$20,99 M |       −$5,81 M |
-| Combinaciones Nuevas          |     +$101,30 M |      +$29,17 M |
-| Combinaciones Descontinuadas  |        $0,00 M |       −$0,15 M |
-| **Impacto total**             | **−$384,37 M** | **−$250,44 M** |
-| Diferencia de conciliación    |        $0,00 M |        $0,00 M |
-| Contribución a la caída total |    **60,55 %** |    **39,45 %** |
-
-> A nivel canal, el efecto Volumen distribuye la variación global de unidades continuas de la empresa según la participación de cada canal en 2025; por lo tanto, no representa por sí solo la contracción propia del canal. **Volumen + Mix de Canales** equivale a la variación de las unidades continuas del canal valorizada a su canasta de 2025: −$350,9 M en Online y −$259,0 M en Físico. El Mix de Productos mide el cambio de composición dentro de cada canal. Los Mix de Canales de ambos canales se compensan (+$4,9 M netos): reflejan el mismo corrimiento de participación y no deben leerse como un mérito de Online ni como un deterioro propio de Físico.
+| Métrica de Carrito | 2025 | 2026 | Variación (2025 → 2026) |
+| --- | ---: | ---: | ---: |
+| UPT Promedio | 3,00 | 2,29 | −23,68 % |
+| SKUs Distintos por Pedido | 1,87 | 1,61 | −13,90 % |
+| % Pedidos de 1 Unidad | 27,70 % | 42,15 % | +14,45 pp |
+| % Pedidos de 2 Unidades | 21,13 % | 23,83 % | +2,70 pp |
+| % Pedidos de 3+ Unidades | 51,17 % | 34,02 % | −17,15 pp |
+| % Pedidos Mono-SKU | 45,35 % | 59,07 % | +13,72 pp |
+| % Pedidos Multi-SKU | 54,65 % | 40,93 % | −13,72 pp |
+| Ticket Promedio (1 Unidad) | $351.588 | $248.535 | −29,31 % |
+| Ticket Promedio (3+ Unidades) | $1.538.750 | $1.151.407 | −25,17 % |
 
 #### 🔹 Hallazgos
 
-**1. Contracción operativa más pronunciada en Físico**
+**1. Se invierte el tamaño del carrito hacia compras de una sola unidad**
 
-Las unidades continuas disminuyeron un **56,87 % en Físico**, frente a un **29,78 % en Online**. En pesos, la variación de unidades continuas (Volumen + Mix de Canales) fue de −$259,0 M en Físico y −$350,9 M en Online: Online pierde más en pesos por su mayor tamaño, pero Físico pierde mucho más en proporción.
+Los pedidos de **1 unidad** saltaron de **27,70 % a 42,15 %** (**+14,45 pp**), mientras que los de **3 o más unidades** cayeron de **51,17 % a 34,02 %** (**−17,15 pp**). Este giro hacia órdenes más pequeñas explica cómo crecen los pedidos totales mientras caen las unidades vendidas.
 
-**2. El corrimiento hacia Online refleja la contracción de Físico, no un crecimiento de Online**
+**2. Predominan los pedidos mono-SKU y cae el ticket dentro de cada tramo**
 
-Online aumentó su participación en las unidades continuas de la empresa del **71,01 % al 79,95 % (+8,94 pp)**, mientras que Físico perdió esa misma proporción. Online no creció: sus unidades continuas cayeron 29,78 %, pero menos que las de Físico. Por eso el Mix de Canales es +$92,55 M en Online y −$87,61 M en Físico, y a nivel empresa se compensan.
-
-**3. La composición interna se deterioró más en Online**
-
-El valor unitario promedio de la canasta a precios de 2025 disminuyó un **17,40 % en Online** y un **11,31 % en Físico**: dentro de las combinaciones continuas de cada canal, ganaron participación las de menor valor unitario. El Mix de Productos fue de −$143,99 M en Online y −$22,21 M en Físico. Por eso, el Mix total de Online (−$51,44 M) combina una ganancia de participación (+$92,55 M) con un deterioro de composición (−$143,99 M), mientras que el de Físico (−$109,82 M) es principalmente pérdida de participación (−$87,61 M), con poca variación de composición (−$22,21 M).
-
-**4. Las combinaciones nuevas compensaron parcialmente la caída**
-
-Aportaron **+$101,30 M en Online** (644 unidades) y **+$29,17 M en Físico** (176 unidades). Sin embargo, esta compensación no fue suficiente para contrarrestar los efectos negativos de Volumen y Mix en ninguno de los canales.
-
-**5. Mayor deterioro financiero relativo en Físico, pero mayor contribución monetaria de Online**
-
-Las Ventas Netas cayeron un **54,98 % en Físico** y un **32,62 % en Online**. Sin embargo, debido a su mayor volumen de ventas inicial, Online explicó el **60,55 % de la caída monetaria total**, frente al **39,45 %** de Físico.
+Los pedidos de un único SKU pasaron del **45,35 % al 59,07 %** (**+13,72 pp**), reflejando menor compra combinada dentro de cada orden. A su vez, bajó el ticket promedio tanto en pedidos de **1 unidad** (**−29,31 %**, de **$351.588** a **$248.535**) como en los de **3+ unidades** (**−25,17 %**, de **$1.538.750** a **$1.151.407**).
 
 <br>
 
-#### 🔸 Q2.C — Diagnóstico de Ventas Netas por Categoría × Canal
+#### 🔸 Q3.C — Base de Clientes (2025 vs. 2026)  
 
-[Ver Consulta SQL →](./sql_business_analysis/q2c_puente_ventas_netas_categoria_canal.sql)
+[Ver Consulta SQL →](./sql_business_analysis/q3c_comportamiento_clientes.sql)
 
 #### 🔹 Resultados
 
-#### Dónde se concentra la caída
-
-| Categoría | Canal | Ventas Netas 2025 | Ventas Netas 2026 | Δ Ventas Netas | Variación | Contribución a la caída global |
-| :-- | :-- | --: | --: | --: | --: | --: |
-| **Total Empresa** | **Todos** | **$1.633,9 M** | **$999,1 M** | **−$634,8 M** | **−38,85 %** | **100,00 %** |
-| TV y Video | Online | $630,3 M | $328,0 M | −$302,3 M | −47,96 % | 47,62 % |
-| TV y Video | Físico | $217,0 M | $84,9 M | −$132,1 M | −60,88 % | 20,81 % |
-| Telefonía | Online | $130,2 M | $57,0 M | −$73,1 M | −56,19 % | 11,52 % |
-| Computación | Físico | $79,1 M | $29,0 M | −$50,1 M | −63,33 % | 7,89 % |
-| Computación | Online | $164,0 M | $118,1 M | −$45,9 M | −27,99 % | 7,23 % |
-| Telefonía | Físico | $49,4 M | $18,0 M | −$31,5 M | −63,68 % | 4,96 % |
-| Accesorios | Online | $68,8 M | $49,7 M | −$19,1 M | −27,71 % | 3,00 % |
-| Accesorios | Físico | $28,8 M | $15,9 M | −$12,9 M | −44,94 % | 2,04 % |
-| Hogar | Físico | $32,2 M | $19,5 M | −$12,7 M | −39,47 % | 2,00 % |
-| Audio | Físico | $49,0 M | $37,9 M | −$11,1 M | −22,64 % | 1,75 % |
-| Hogar | Online | $77,7 M | $86,6 M | +$8,9 M | +11,50 % | −1,41 % |
-| Audio | Online | $107,5 M | $154,6 M | +$47,1 M | +43,76 % | −7,41 % |
-
-> La contribución se calcula respecto de la caída global de Ventas Netas. Las combinaciones que crecieron presentan porcentajes negativos porque compensan parcialmente el deterioro de la empresa.
-
-#### Cómo se comporta cada combinación
-
-La siguiente apertura separa la evolución de las combinaciones continuas (unidades, composición y precio neto) del aporte de las combinaciones nuevas.
-
-| Categoría | Canal | Unidades continuas (var. %) | Participación en unidades continuas (2025 → 2026) | Canasta constante (var. %) | Precio neto a mix 2026 (var. %) | Ventas continuas (var. % y Δ) | Ventas nuevas 2026 |
-| :-- | :-- | --: | :--: | --: | --: | --: | --: |
-| **Total Empresa** | **Todos** | **−37,63 %** | **—** | **—** | **—** | **−46,83 % (−$765,1 M)** | **+$130,5 M** |
-| TV y Video | Online | −44,58 % | 12,25 % → 10,89 % (−1,36 pp) | −7,19 % | +1,17 % | −47,96 % (−$302,3 M) | — |
-| TV y Video | Físico | −62,38 % | 4,43 % → 2,67 % (−1,76 pp) | +1,47 % | +1,31 % | −61,33 % (−$133,1 M) | +$1,0 M |
-| Telefonía | Online | −60,21 % | 4,03 % → 2,57 % (−1,46 pp) | +4,43 % | +2,18 % | −57,54 % (−$74,9 M) | +$1,7 M |
-| Computación | Físico | −71,78 % | 5,08 % → 2,30 % (−2,78 pp) | −7,31 % | +0,52 % | −73,71 % (−$58,3 M) | +$8,2 M |
-| Computación | Online | −51,71 % | 11,09 % → 8,59 % (−2,50 pp) | +5,80 % | +1,41 % | −48,19 % (−$79,0 M) | +$33,1 M |
-| Telefonía | Físico | −66,18 % | 1,43 % → 0,78 % (−0,66 pp) | +0,81 % | +1,83 % | −65,28 % (−$32,3 M) | +$0,8 M |
-| Accesorios | Online | −33,87 % | 18,24 % → 19,34 % (+1,10 pp) | +3,33 % | +1,38 % | −30,73 % (−$21,1 M) | +$2,1 M |
-| Accesorios | Físico | −55,46 % | 7,53 % → 5,38 % (−2,15 pp) | +13,92 % | +0,90 % | −48,81 % (−$14,1 M) | +$1,1 M |
-| Hogar | Físico | −40,48 % | 6,20 % → 5,92 % (−0,28 pp) | +1,70 % | +0,46 % | −39,18 % (−$12,6 M) | — |
-| Audio | Físico | −56,59 % | 4,32 % → 3,01 % (−1,31 pp) | −6,92 % | +0,09 % | −59,55 % (−$29,2 M) | +$18,1 M |
-| Hogar | Online | +8,82 % | 14,82 % → 25,86 % (+11,04 pp) | +1,64 % | +0,81 % | +11,50 % (+$8,9 M) | — |
-| Audio | Online | −25,10 % | 10,58 % → 12,71 % (+2,13 pp) | +9,87 % | +1,99 % | −16,08 % (−$17,3 M) | +$64,3 M |
-
-> **Cómo leer la tabla.** Las ventas continuas se abren en tres factores que se multiplican: *unidades continuas × canasta constante × precio neto a mix 2026*. Ejemplo, TV y Video Online: 0,5542 × 0,9281 × 1,0117 = 0,5204, es decir −47,96 %. La **canasta constante** es el valor unitario promedio de las unidades continuas valorizadas a precios netos de 2025 en ambos años: su variación refleja solo cambios de composición. El **precio neto a mix 2026** compara el valor neto unitario efectivo de 2026 con los precios netos de 2025, manteniendo la composición de unidades de 2026: resume el efecto conjunto de precios y descuentos, sin separarlos. La **participación** es el peso de cada combinación en las unidades continuas de la empresa en cada año. Las **ventas nuevas** son combinaciones producto × canal sin ventas en 2025 y con ventas en 2026.
->
-> **Referencias de la empresa:** unidades continuas −37,63 % y ventas continuas −46,83 %. Una combinación con unidades continuas por debajo de −37,63 % pierde participación; una por encima, la gana.
+| Métrica de Clientes | 2025 | 2026 | Variación (2025 → 2026) |
+| --- | ---: | ---: | ---: |
+| Clientes Activos | 62 | 99 | +59,68 % |
+| Clientes Nuevos | 33 | 37 | +12,12 % |
+| Clientes Recurrentes | 29 | 62 | +113,79 % |
+| Pedidos por Cliente | 25,50 | 16,66 | −34,67 % |
+| Facturación por Cliente | $26.353.672 | $10.092.070 | −61,71 % |
+| Ticket Cliente Nuevo | $1.031.742 | $507.182 | −50,84 % |
+| Ticket Cliente Recurrente | $1.035.490 | $664.754 | −35,80 % |
 
 #### 🔹 Hallazgos
 
-**1. TV y Video concentra la mayor parte del deterioro**
+**1. Más clientes activos, pero menor frecuencia y menor facturación por cliente**
 
-La categoría perdió **$434,4 M** entre ambos canales, el **68,43 % de la caída global**, pese a representar el 51,85 % de las Ventas Netas de 2025. Online explica $302,3 M (47,62 %) y Físico $132,1 M (20,81 %).
+La base activa creció de **62 a 99 clientes** (**+59,68 %**), con **37** clientes nuevos y **62** recurrentes. Sin embargo, los pedidos por cliente bajaron de **25,50 a 16,66** (**−34,67 %**) y la facturación anual por cliente cayó **−61,71 %**.
 
-Sus unidades continuas disminuyeron más que el promedio de la empresa: **−44,58 % en Online y −62,38 % en Físico**, frente al −37,63 % global. Las combinaciones nuevas casi no compensaron: no hubo nuevas en Online y en Físico aportaron $1,0 M.
+**2. El ticket cayó en ambos segmentos, con mayor golpe en clientes nuevos**
 
-La composición se comportó distinto según el canal. En Online la canasta a precios constantes se abarató un **7,19 %**: se combinaron la contracción de unidades y un desplazamiento hacia productos de menor valor. En Físico la canasta subió 1,47 %, por lo que el deterioro estuvo explicado principalmente por la pérdida de unidades.
-
-**2. Telefonía y Computación son los siguientes focos de deterioro, con dinámicas diferentes**
-
-Telefonía perdió **$104,6 M** entre ambos canales (16,48 % de la caída global). Sus unidades continuas cayeron 60,21 % en Online y 66,18 % en Físico, y sus ventas continuas 57,54 % y 65,28 %. La composición y el precio neto a mix amortiguaron parcialmente la caída (canasta +4,43 % y +0,81 %; precio neto +2,18 % y +1,83 %), pero las combinaciones nuevas aportaron apenas $2,5 M entre ambos canales.
-
-Computación perdió **$96,0 M** (15,12 % de la caída global).
-
-En Físico está el caso más crítico de la tabla: las ventas continuas cayeron **73,71 %**, con unidades continuas −71,78 % y una canasta que además se abarató 7,31 %. Las combinaciones nuevas aportaron $8,2 M, insuficientes para compensar.
-
-En Online, las unidades totales crecieron 3,61 % (de 526 a 545), pero las continuas cayeron de 526 a 254 (−51,71 %). La diferencia son las 291 unidades de combinaciones nuevas, que generaron **$33,1 M**. Así, las ventas netas del segmento cayeron $45,9 M, aunque su base continua retrocedió $79,0 M.
-
-**3. Audio Online crece gracias a combinaciones nuevas; Hogar Online, con su base continua**
-
-Audio Online aumentó sus Ventas Netas **$47,1 M (+43,76 %)**, pero sus ventas continuas disminuyeron $17,3 M (−16,08 %) y sus unidades continuas cayeron 25,10 %. El crecimiento lo explican las combinaciones nuevas: **$64,3 M y 316 unidades**.
-
-En Audio Físico, las ventas continuas cayeron $29,2 M (−59,55 %), pero las nuevas aportaron $18,1 M (81 unidades) y la caída total del segmento quedó en $11,1 M (−22,64 %).
-
-Hogar Online creció **$8,9 M (+11,50 %) sin combinaciones nuevas**: sus unidades continuas aumentaron 8,82 % y su canasta constante 1,64 %. Su participación en las unidades continuas de la empresa pasó de 14,82 % a 25,86 % (+11,04 pp). Es la única combinación categoría × canal cuyas ventas continuas crecieron.
-
-Las combinaciones nuevas están concentradas: Audio Online (+$64,3 M), Computación Online (+$33,1 M) y Audio Físico (+$18,1 M) reúnen el **88,6 %** de las ventas nuevas de la empresa.
-
-**4. La composición pesa más que el precio neto**
-
-La canasta constante cayó en tres combinaciones: TV y Video Online (−7,19 %), Computación Físico (−7,31 %) y Audio Físico (−6,92 %). En las demás subió, con el mayor aumento en Accesorios Físico (+13,92 %).
-
-El precio neto a mix 2026, en cambio, es positivo en las doce combinaciones, entre **+0,09 % y +2,18 %**: con la composición de 2026, cada unidad se vendió a un valor neto levemente superior al de 2025. El precio neto promedio por unidad solo cayó en esas mismas tres combinaciones (**−6,10 %, −6,84 % y −6,83 %**), por lo que esa caída viene de la composición y no de una baja del valor neto unitario.
-
-La tasa de descuento de las combinaciones continuas subió en todas, entre **+0,95 y +4,28 pp** (de 2,78 %–3,32 % en 2025 a 4,27 %–7,56 % en 2026). Con precio neto igual o mayor y más descuento, los precios de lista habrían subido; este indicador no separa precio de lista y descuento, eso se desarrolla en el puente de Q2.A.
-
-#### Consideraciones metodológicas
-
-* Q2.C no construye un nuevo puente aditivo: localiza la caída por categoría × canal y abre cada variación en continuas, nuevas y descontinuadas. Las causas (Volumen, Mix, Precio y Descuentos) se explican en Q2.A y Q2.B.
-* La clasificación en continuas, nuevas y descontinuadas se hace por producto × canal y luego se agrupa por categoría × canal. Una combinación nueva es un producto sin ventas en ese canal en 2025 y con ventas en 2026; no implica necesariamente un producto recién lanzado.
-* **Conciliación:** Δ Ventas Netas = Δ ventas continuas + ventas nuevas + descontinuadas (−$765,1 M + $130,5 M − $0,2 M = −$634,8 M). Las descontinuadas son solo de Hogar Físico (−$0,15 M) y no se muestran. La consulta incluye el control `diferencia_conciliacion`, que da 0,00 en las doce filas.
-* La fila **Total Empresa** es la suma de las doce combinaciones; la consulta trae una variante comentada que la calcula.
-* Las participaciones en la caída global se calculan sobre la variación total de Ventas Netas; los porcentajes negativos corresponden a combinaciones que compensan parcialmente la caída.
+En 2025 ambos grupos compraban a un ticket muy similar (**~$1,03 M**). En 2026, el ticket de **clientes recurrentes cayó −35,80 %** (**$664.754**) y el de **clientes nuevos cayó −50,84 %** (**$507.182**).
 
 <br>
 
-#### 🔹 Puente analítico → Q3
+#### 🔹 Consideraciones metodológicas
 
-Q2 mide cuánto cayeron las Ventas Netas, qué efectos pesan a nivel empresa y canal, y dónde se concentra la caída por categoría × canal.
-
-**Q3 cambia la unidad de análisis:** pasa del valor monetario total al comportamiento por pedido, examinando la evolución del **Ticket Comercial** mediante **órdenes, UPT y ASP**, y profundizando además en la evolución de cada canal.
+- **Alcance:** pedidos entregados (`order_status = 'delivered'`), comparando `2026` frente a `2025`.
+- **Métricas de ticket y descuentos:** `Ticket Comercial = Ventas Netas Comerciales / Pedidos`; `UPT = Unidades Totales / Pedidos`; `ASP Neto = Ventas Netas Comerciales / Unidades Totales`; `Tasa de Descuento = Descuentos / Ventas Brutas`.
+- **Carrito y clientes:** `Mono-SKU` corresponde a pedidos con 1 `product_id` distinto; `Clientes Nuevos` son aquellos cuyo primer año de compra entregada coincide con el año analizado, y `Recurrentes` los que ya habían comprado en años anteriores.
 
 <br>
+
+#### 🔹 Puente analítico → Rama de Rentabilidad
+
+Q2 y Q3 cierran la rama comercial: en 2026 hay más pedidos y más clientes activos, pero con carritos más chicos, menor frecuencia anual y menor valor por unidad, mientras que el efecto precio/descuento fue acotado. Como la Ganancia Neta cae más que las ventas (**−65,58 %** frente a **−38,85 %**, Q1), **Q4–Q6** abordan la rentabilidad para explicar qué ocurrió con costos, márgenes y resultado neto.
+
+<br>
+
 </details>
 
 #### ├─ 🔹 Q3 — Descomposición del Ticket Comercial y Comportamiento de Compra por Canal: ¿Por qué cae la facturación por pedido?  
