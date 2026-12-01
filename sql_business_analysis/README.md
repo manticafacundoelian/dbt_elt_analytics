@@ -354,7 +354,7 @@ Q2 mide cuánto cayeron las Ventas Netas, qué efectos pesan a nivel empresa y c
 <br>
 </details>
 
-#### ├─ 🔹 Q3 — Descomposición del Ticket Comercial, Carrito y Clientes: ¿Por qué cae la facturación por pedido?  
+#### ├─ 🔹 Q3 — Ticket Comercial, Estructura del Pedido y Comportamiento de Compra: ¿Por qué cae la facturación por pedido?
 
 <details>
 <summary><strong>Ver desarrollo de Q3</strong></summary>
@@ -363,206 +363,147 @@ Q2 mide cuánto cayeron las Ventas Netas, qué efectos pesan a nivel empresa y c
 
 #### 🔹 Síntesis ejecutiva
 
-Entre 2025 y 2026, los pedidos crecieron un **4,30 %** (**1.581 → 1.649**), pero las Ventas Netas Comerciales cayeron un **38,85 %** (**$1.633,93 M → $999,11 M**). La explicación central está en la caída del Ticket Comercial (**−41,37 %**, de **$1.033.477** a **$605.891**), provocada por retrocesos simultáneos y de magnitud similar en las Unidades por Pedido (**UPT: −23,68 %**, de **3,00 a 2,29**) y en el Precio Unitario Promedio (**ASP Neto: −23,18 %**, de **$344.275** a **$264.456**).
+**¿Qué pasó con el ticket?** Entre 2025 y 2026 los pedidos crecieron **4,30 %** (de 1.581 a 1.649), pero las Ventas Netas cayeron **38,85 %**. La explicación está en el **Ticket Comercial**, que bajó **41,37 %** (de $1.033.477 a $605.891): cada pedido pasó a contener menos unidades (**UPT −23,68 %**, de 3,00 a 2,29) y cada unidad generó menos valor (**ASP −23,18 %**, de $344.275 a $264.456). Las ventas son el producto de los tres factores: 1,0430 × 0,7632 × 0,7682 = 0,6115, es decir −38,85 %.
 
-Este deterioro se da tanto en **Online** (**−42,95 %** de ticket, pese a ganar **+9,34 pp** de participación en pedidos y crecer **+18,10 %** en órdenes) como en **Físico** (**−36,75 %** de ticket, con caídas de **−28,82 %** en pedidos y **−44,19 %** en unidades). En la composición del carrito, los pedidos de **1 unidad** pasaron del **27,70 % al 42,15 %**, los de **3 o más unidades** cayeron del **51,17 % al 34,02 %** y los pedidos **mono-SKU** subieron del **45,35 % al 59,07 %**. Finalmente, aunque la base de clientes activos creció de **62 a 99** (**+59,68 %**), cayeron la frecuencia anual (**25,50 a 16,66** pedidos/cliente, **−34,67 %**) y la facturación por cliente (**−61,71 %**), con caídas de ticket tanto en clientes **recurrentes (−35,80 %)** como **nuevos (−50,84 %)**.
+**¿Cambió el tipo de pedido?** Sí. Los pedidos de una sola unidad pasaron de **27,70 % a 42,15 %** (+14,44 pp) y los de tres o más unidades de **51,17 % a 34,02 %** (−17,15 pp). Pero no fue solo un cambio de mezcla: el ticket de cada tipo de pedido también cayó (−29,31 % en los de una unidad y −25,17 % en los de tres o más).
 
-<br>
+**¿Se perdieron clientes?** No. Los clientes activos subieron de **62 a 99 (+59,68 %)** y la retención fue de **98,39 %** (61 de los 62 clientes activos en 2025 volvieron a comprar). Lo que cayó es lo que compra cada cliente: **pedidos por cliente −34,68 %** (de 25,50 a 16,66) y **facturación por cliente −61,71 %**. Además, los clientes en su año de alta pasaron de aportar el 53,61 % de las ventas al 31,27 %.
 
-#### 🔸 Q3.A — Descomposición del Ticket Comercial y Comportamiento por Canal (2025 vs. 2026)  
+**¿Se repite en ambos canales?** Sí, pero con mecanismos distintos. En **Online** los pedidos crecieron **18,10 %** y su participación subió 9,34 pp (de 70,59 % a 79,93 %), pero el ticket cayó **42,95 %**: la caída de ventas (−32,62 %) viene de pedidos más chicos y de menor valor unitario. En **Físico** cayeron los pedidos (**−28,82 %**) y también el ticket (**−36,75 %**), por lo que sus ventas se contrajeron **54,98 %**.
 
-[Ver Consulta SQL →](./sql_business_analysis/q3a_ticket_comercial_y_canales.sql)
+---
 
-#### 🔹 Resultados
+#### 🔹 Q3.A — ¿Qué pasó con el ticket? Pedidos × UPT × ASP (2025 vs. 2026)
 
-| Segmento | Pedidos (2025 → 2026 / Var.) | Part. Pedidos (2025 → 2026 / Δ pp) | Unidades (2025 → 2026 / Var.) | UPT (2025 → 2026 / Var.) | ASP Neto (2025 → 2026 / Var.) | Ticket Comercial (2025 → 2026 / Var.) | Ventas Netas (2025 → 2026 / Var.) | Tasa Descuento (2025 → 2026 / Δ pp) |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| **Total Empresa** | 1.581 → 1.649 (+4,30 %) | 100,00 % → 100,00 % (0,00 pp) | 4.746 → 3.778 (−20,40 %) | 3,00 → 2,29 (−23,68 %) | $344.275 → $264.456 (−23,18 %) | $1.033.477 → $605.891 (−41,37 %) | $1.633,93 M → $999,11 M (−38,85 %) | 3,00 % → 6,10 % (+3,10 pp) |
-| **Online** | 1.116 → 1.318 (+18,10 %) | 70,59 % → 79,93 % (+9,34 pp) | 3.368 → 3.009 (−10,66 %) | 3,02 → 2,28 (−24,35 %) | $349.876 → $263.879 (−24,58 %) | $1.055.898 → $602.436 (−42,95 %) | $1.178,38 M → $794,01 M (−32,62 %) | 2,98 % → 6,04 % (+3,06 pp) |
-| **Físico** | 465 → 331 (−28,82 %) | 29,41 % → 20,07 % (−9,34 pp) | 1.378 → 769 (−44,19 %) | 2,96 → 2,32 (−21,60 %) | $330.584 → $266.716 (−19,32 %) | $979.667 → $619.651 (−36,75 %) | $455,55 M → $205,10 M (−54,98 %) | 3,03 % → 6,31 % (+3,29 pp) |
+[Ver Consulta SQL →](./sql_business_analysis/q3a_ticket_comercial.sql)
 
-#### 🔹 Hallazgos
+##### Evolución de los componentes del Ticket Comercial
 
-**1. El deterioro del Ticket responde a caídas simultáneas de UPT y ASP en ambos canales**
+| Indicador | Total Empresa | Online | Físico |
+| :--- | ---: | ---: | ---: |
+| **Pedidos** | **1.581 → 1.649 (+4,30 %)** | **1.116 → 1.318 (+18,10 %)** | **465 → 331 (−28,82 %)** |
+| Participación en los pedidos | — | 70,59 % → 79,93 % (+9,34 pp) | 29,41 % → 20,07 % (−9,34 pp) |
+| Unidades Totales | 4.746 → 3.778 (−20,40 %) | 3.368 → 3.009 (−10,66 %) | 1.378 → 769 (−44,19 %) |
+| **Unidades por Pedido (UPT)** | **3,00 → 2,29 (−23,68 %)** | **3,02 → 2,28 (−24,35 %)** | **2,96 → 2,32 (−21,60 %)** |
+| **ASP Neto** | **$344.275 → $264.456 (−23,18 %)** | **$349.876 → $263.879 (−24,58 %)** | **$330.584 → $266.716 (−19,32 %)** |
+| **Ticket Comercial** | **$1.033.477 → $605.891 (−41,37 %)** | **$1.055.898 → $602.436 (−42,95 %)** | **$979.667 → $619.651 (−36,75 %)** |
+| Ventas Netas Comerciales | $1.633,9 M → $999,1 M (−38,85 %) | $1.178,38 M → $794,01 M (−32,62 %) | $455,55 M → $205,10 M (−54,98 %) |
+| Tasa de Descuento | 3,0 % → 6,1 % (+3,1 pp) | 2,98 % → 6,04 % (+3,06 pp) | 3,03 % → 6,31 % (+3,29 pp) |
 
-El Ticket Comercial cayó **−41,37 %** en 2026 a nivel empresa por caídas conjuntas en **UPT (−23,68 %)** y **ASP Neto (−23,18 %)**. Aunque el volumen de pedidos creció **+4,30 %**, las unidades totales cayeron **−20,40 %** y las ventas netas **−38,85 %**. La misma dinámica se repite en **Online (−42,95 %** de ticket; UPT **−24,35 %** y ASP **−24,58 %**) y en **Físico (−36,75 %** de ticket; UPT **−21,60 %** y ASP **−19,32 %**).
+##### Cómo se combinan los componentes (variación 2025 → 2026)
 
-**2. Online gana participación en pedidos, pero no compensa la contracción del ticket ni la caída en Físico**
+| Variación | Total Empresa | Online | Físico |
+| :--- | ---: | ---: | ---: |
+| Pedidos | +4,30 % | +18,10 % | −28,82 % |
+| × UPT | −23,68 % | −24,35 % | −21,60 % |
+| × ASP Neto | −23,18 % | −24,58 % | −19,32 % |
+| **= Ventas Netas Comerciales** | **−38,85 %** | **−32,62 %** | **−54,98 %** |
+| *Ticket Comercial (UPT × ASP)* | *−41,37 %* | *−42,95 %* | *−36,75 %* |
 
-La participación de **Online** en los pedidos subió **+9,34 pp** (**70,59 % → 79,93 %**, con **+18,10 %** en pedidos), mientras **Físico** cayó **−28,82 %** en pedidos y **−44,19 %** en unidades, reduciendo sus ventas netas en **−54,98 %**. En **Online**, pese al crecimiento en órdenes, la caída del ticket (**−42,95 %**) y de las unidades (**−10,66 %**) llevó a una baja del **−32,62 %** en ventas netas.
+> **Cómo leer la tabla.** Las ventas se abren en tres factores que se multiplican: *pedidos × UPT × ASP*. Cada variación se pasa a "cuánto queda": −23,68 % es ×0,7632. Total Empresa: 1,0430 × 0,7632 × 0,7682 = 0,6115 (−38,85 %); Online: 1,1810 × 0,7565 × 0,7542 = 0,6738 (−32,62 %); Físico: 0,7118 × 0,7840 × 0,8068 = 0,4502 (−54,98 %). El **Ticket Comercial** es Ventas ÷ Pedidos, o UPT × ASP.
 
-**3. El aumento de descuentos acompaña la caída del ASP, pero el motor principal es la canasta**
+##### Hallazgos Q3.A
 
-La tasa de descuento subió **+3,10 pp** a nivel empresa (**3,00 % → 6,10 %**), con incrementos similares en **Online (+3,06 pp)** y **Físico (+3,29 pp)**, en paralelo a la caída del ASP Neto (**−23,18 %** total). Como ya mostró **Q2**, el efecto neto de precio de lista y descuentos fue acotado frente al cambio en la composición de la canasta, por lo que la caída del ASP responde principalmente a lo que se compra y se vende, más que a descuentos masivos.
+- **Los pedidos crecieron, pero las ventas no:** los pedidos subieron 4,30 % mientras las unidades totales cayeron 20,40 % y las Ventas Netas 38,85 %. La caída no viene de tener menos pedidos, sino de pedidos con menos unidades y de menor valor por unidad.
+- **El ticket cayó por dos componentes de magnitud similar:** UPT −23,68 % y ASP −23,18 %. Ninguno de los dos explica por sí solo la caída del ticket (−41,37 %).
+- **Online y Físico perdieron ventas por mecanismos distintos:** en Online los pedidos crecieron 18,10 % y ganaron 9,34 pp de participación, pero el ticket cayó 42,95 % (UPT −24,35 %, ASP −24,58 %). En Físico se combinaron menos pedidos (−28,82 %) con un ticket menor (−36,75 %; UPT −21,60 %, ASP −19,32 %), y por eso su caída de ventas es la mayor (−54,98 % frente a −32,62 % en Online).
+- **El ASP baja sobre todo por lo que se vende, no por lo que se cobra:** la tasa de descuento subió 3,1 pp (de 3,0 % a 6,1 %) y el ASP bajó 23,18 %, pero esta tabla no permite aislar cuánto se debe a cada cosa. Q2 lo acota: a nivel empresa Precio de Lista y Descuentos se compensaron (saldo favorable de +$11,0 M) y el valor unitario de la canasta de unidades continuas, a precios de 2025, cayó 17,40 % en Online y 11,31 % en Físico (Q2.B). Con las cifras de Q2, el ASP de las combinaciones continuas cayó **14,75 %** (de ≈$344,5 mil a ≈$293,7 mil), menos que el −23,18 % del total, porque las 820 unidades de combinaciones nuevas se vendieron a ≈$159,1 mil por unidad.
 
-<br>
+> **Nota metodológica:** base `fact_orders`, pedidos entregados. El ASP y el Ticket Comercial usan Ventas Netas Comerciales (antes de devoluciones), la misma base de Q2: las ventas netas ($1.633,9 M y $999,1 M) y las unidades (4.746 y 3.778) coinciden con Q2. La consulta incluye el control `control_vs_items`, que compara las ventas de `fact_orders` con las de `fact_order_items` (entregados y no cancelados) y da 0,00 en las tres filas. Las participaciones son la distribución de los pedidos entre canales; el resto de las métricas se calcula para cada canal por separado.
 
-#### 🔸 Q3.B — Estructura del Carrito (2025 vs. 2026)  
+---
+
+#### 🔹 Q3.B — ¿Cambió el tipo de pedido? Estructura del carrito
 
 [Ver Consulta SQL →](./sql_business_analysis/q3b_estructura_carrito.sql)
 
-#### 🔹 Resultados
+##### Tamaño y composición del pedido (2025 → 2026)
 
-| Métrica de Carrito | 2025 | 2026 | Variación (2025 → 2026) |
-| --- | ---: | ---: | ---: |
-| UPT Promedio | 3,00 | 2,29 | −23,68 % |
-| SKUs Distintos por Pedido | 1,87 | 1,61 | −13,90 % |
-| % Pedidos de 1 Unidad | 27,70 % | 42,15 % | +14,45 pp |
-| % Pedidos de 2 Unidades | 21,13 % | 23,83 % | +2,70 pp |
-| % Pedidos de 3+ Unidades | 51,17 % | 34,02 % | −17,15 pp |
-| % Pedidos Mono-SKU | 45,35 % | 59,07 % | +13,72 pp |
-| % Pedidos Multi-SKU | 54,65 % | 40,93 % | −13,72 pp |
-| Ticket Promedio (1 Unidad) | $351.588 | $248.535 | −29,31 % |
-| Ticket Promedio (3+ Unidades) | $1.538.750 | $1.151.407 | −25,17 % |
+| Indicador | Total Empresa | Online | Físico |
+| :--- | ---: | ---: | ---: |
+| **Pedidos de 1 unidad** | **27,70 % → 42,15 % (+14,44 pp)** | **26,97 % → 42,19 % (+15,21 pp)** | **29,46 % → 41,99 % (+12,53 pp)** |
+| Pedidos de 2 unidades | 21,13 % → 23,83 % (+2,70 pp) | 21,42 % → 23,82 % (+2,40 pp) | 20,43 % → 23,87 % (+3,44 pp) |
+| **Pedidos de 3 o más unidades** | **51,17 % → 34,02 % (−17,15 pp)** | **51,61 % → 33,99 % (−17,62 pp)** | **50,11 % → 34,14 % (−15,97 pp)** |
+| Pedidos de un solo producto | 45,35 % → 59,07 % (+13,72 pp) | 45,25 % → 59,64 % (+14,38 pp) | 45,59 % → 56,80 % (+11,21 pp) |
+| Unidades por pedido (UPT) | 3,00 → 2,29 (−23,68 %) | 3,02 → 2,28 (−24,35 %) | 2,96 → 2,32 (−21,60 %) |
+| Productos distintos por pedido | 1,87 → 1,61 | 1,88 → 1,60 | 1,82 → 1,65 |
 
-#### 🔹 Hallazgos
+##### Ticket según el tipo de pedido (2025 → 2026)
 
-**1. Se invierte el tamaño del carrito hacia compras de una sola unidad**
+| Tipo de pedido | Total Empresa | Online | Físico |
+| :--- | ---: | ---: | ---: |
+| **Ticket promedio** | **$1.033.477 → $605.891 (−41,37 %)** | **$1.055.898 → $602.436 (−42,95 %)** | **$979.667 → $619.651 (−36,75 %)** |
+| 1 unidad | $351.588 → $248.535 (−29,31 %) | $355.165 → $241.311 (−32,06 %) | $343.729 → $277.430 (−19,29 %) |
+| 2 unidades | $703.843 → $459.144 (−34,77 %) | $714.264 → $466.399 (−34,70 %) | $677.625 → $430.306 (−36,50 %) |
+| 3 o más unidades | $1.538.750 → $1.151.407 (−25,17 %) | $1.563.834 → $1.145.965 (−26,72 %) | $1.476.738 → $1.172.985 (−20,57 %) |
 
-Los pedidos de **1 unidad** saltaron de **27,70 % a 42,15 %** (**+14,45 pp**), mientras que los de **3 o más unidades** cayeron de **51,17 % a 34,02 %** (**−17,15 pp**). Este giro hacia órdenes más pequeñas explica cómo crecen los pedidos totales mientras caen las unidades vendidas.
+##### Hallazgos Q3.B
 
-**2. Predominan los pedidos mono-SKU y cae el ticket dentro de cada tramo**
+- **El pedido típico se achicó:** los pedidos de una unidad pasaron de 27,70 % a 42,15 % del total (+14,44 pp) y los de tres o más unidades de 51,17 % a 34,02 % (−17,15 pp). Aumentó también el peso de las compras de un solo producto (45,35 % → 59,07 %, +13,72 pp) y los productos distintos por pedido bajaron de 1,87 a 1,61. Es lo que está detrás de la caída del UPT (−23,68 %).
+- **No fue solo un cambio en el tipo de pedido: cada tipo valió menos.** El ticket cayó dentro de cada tramo: −29,31 % en los pedidos de una unidad, −34,77 % en los de dos y −25,17 % en los de tres o más. Incluso un pedido del mismo tamaño pasó a valer menos, lo que es coherente con el menor valor unitario de la canasta que muestra Q2.
+- **El patrón se repite en ambos canales y es más marcado en Online:** en Online los pedidos de una unidad ganaron 15,21 pp y los de tres o más perdieron 17,62 pp (en Físico, +12,53 pp y −15,97 pp). El ticket de los pedidos de una unidad cayó 32,06 % en Online y 19,29 % en Físico.
 
-Los pedidos de un único SKU pasaron del **45,35 % al 59,07 %** (**+13,72 pp**), reflejando menor compra combinada dentro de cada orden. A su vez, bajó el ticket promedio tanto en pedidos de **1 unidad** (**−29,31 %**, de **$351.588** a **$248.535**) como en los de **3+ unidades** (**−25,17 %**, de **$1.538.750** a **$1.151.407**).
+> **Nota metodológica:** base `fact_order_items`, pedidos entregados y no cancelados (la misma de Q2). Cada pedido se clasifica por la cantidad total de unidades que contiene; "producto" es un `product_id` y un pedido de un solo producto puede tener varias unidades. El ticket por tipo es el promedio de las Ventas Netas de los pedidos de ese tipo. Las variaciones en pp se calculan sobre los valores sin redondear, por lo que al restar los porcentajes mostrados pueden aparecer diferencias de un centésimo; los pp del tramo de 2 unidades y las variaciones de su ticket se calculan con los valores mostrados.
 
-<br>
+---
 
-#### 🔸 Q3.C — Base de Clientes (2025 vs. 2026)  
+#### 🔹 Q3.C — ¿Quién compra? Clientes, frecuencia y retención
 
-[Ver Consulta SQL →](./sql_business_analysis/q3c_comportamiento_clientes.sql)
+[Ver Consulta SQL →](./sql_business_analysis/q3c_clientes_frecuencia.sql)
 
-#### 🔹 Resultados
+##### Base de clientes y retención
 
-| Métrica de Clientes | 2025 | 2026 | Variación (2025 → 2026) |
-| --- | ---: | ---: | ---: |
-| Clientes Activos | 62 | 99 | +59,68 % |
-| Clientes Nuevos | 33 | 37 | +12,12 % |
-| Clientes Recurrentes | 29 | 62 | +113,79 % |
-| Pedidos por Cliente | 25,50 | 16,66 | −34,67 % |
-| Facturación por Cliente | $26.353.672 | $10.092.070 | −61,71 % |
-| Ticket Cliente Nuevo | $1.031.742 | $507.182 | −50,84 % |
-| Ticket Cliente Recurrente | $1.035.490 | $664.754 | −35,80 % |
+| Indicador | 2025 | 2026 | Variación |
+| :--- | ---: | ---: | ---: |
+| **Clientes activos** | **62** | **99** | **+59,68 %** |
+| Nuevos (primera compra en el año) | 33 | 37 | +12,12 % |
+| Recurrentes (primera compra en un año anterior) | 29 | 62 | +113,79 % |
+| Clientes activos del año anterior | 30 | 62 | — |
+| Vuelven a comprar | 29 | 61 | — |
+| Perdidos | 1 | 1 | — |
+| Reactivados (recurrentes que no compraron el año anterior) | 0 | 1 | — |
+| **Retención** | **96,67 %** | **98,39 %** | **+1,72 pp** |
 
-#### 🔹 Hallazgos
+##### Frecuencia, ticket y facturación por cliente
 
-**1. Más clientes activos, pero menor frecuencia y menor facturación por cliente**
+| Indicador | 2025 | 2026 | Variación |
+| :--- | ---: | ---: | ---: |
+| Clientes activos | 62 | 99 | +59,68 % |
+| **Pedidos por cliente** | **25,50** | **16,66** | **−34,68 %** |
+| **Ticket Comercial** | **$1.033.477** | **$605.891** | **−41,37 %** |
+| **Facturación por cliente** | **$26.353.672** | **$10.092.070** | **−61,71 %** |
+| Pedidos | 1.581 | 1.649 | +4,30 % |
+| Ventas Netas | $1.633,9 M | $999,1 M | −38,85 % |
 
-La base activa creció de **62 a 99 clientes** (**+59,68 %**), con **37** clientes nuevos y **62** recurrentes. Sin embargo, los pedidos por cliente bajaron de **25,50 a 16,66** (**−34,67 %**) y la facturación anual por cliente cayó **−61,71 %**.
+##### Clientes nuevos y recurrentes
 
-**2. El ticket cayó en ambos segmentos, con mayor golpe en clientes nuevos**
+| Indicador | Nuevos 2025 | Nuevos 2026 | Recurrentes 2025 | Recurrentes 2026 |
+| :--- | ---: | ---: | ---: | ---: |
+| Clientes | 33 | 37 | 29 | 62 |
+| Pedidos | 849 | 616 | 732 | 1.033 |
+| Pedidos por cliente | 25,73 | 16,65 | 25,24 | 16,66 |
+| Ticket Comercial | $1.031.742 | $507.182 | $1.035.490 | $664.754 |
+| Ventas Netas | $875,9 M | $312,4 M | $758,0 M | $686,7 M |
+| Participación en las ventas | 53,61 % | 31,27 % | 46,39 % | 68,73 % |
 
-En 2025 ambos grupos compraban a un ticket muy similar (**~$1,03 M**). En 2026, el ticket de **clientes recurrentes cayó −35,80 %** (**$664.754**) y el de **clientes nuevos cayó −50,84 %** (**$507.182**).
+> **Cómo leer la tabla de frecuencia.** Las ventas se abren en *clientes activos × pedidos por cliente × ticket*: 1,5968 × 0,6532 × 0,5863 = 0,6115 (−38,85 %). Y como el ticket es UPT × ASP, la cadena completa es *clientes × pedidos por cliente × UPT × ASP*: **+59,68 % × −34,68 % × −23,68 % × −23,18 %**.
 
-<br>
+##### Hallazgos Q3.C
 
-#### 🔹 Consideraciones metodológicas
+- **La base de clientes creció y casi no se perdieron clientes:** los activos pasaron de 62 a 99 (+59,68 %) y la retención fue de 98,39 %: de los 62 clientes activos en 2025, 61 compraron en 2026 (en 2025 había sido de 96,67 %). Los recurrentes se duplicaron con creces (de 29 a 62) y los nuevos aumentaron de 33 a 37. La caída de ventas no viene de perder clientes.
+- **Cada cliente compró menos veces y por menos valor:** los pedidos por cliente cayeron 34,68 % (de 25,50 a 16,66) y el ticket 41,37 %, por lo que la facturación por cliente se redujo **61,71 %** (de $26.353.672 a $10.092.070). Como los clientes crecieron 59,68 % y los pedidos solo 4,30 %, la mayor base de clientes no alcanzó para compensar.
+- **La frecuencia cayó igual en clientes nuevos y recurrentes:** 16,65 y 16,66 pedidos por cliente en 2026, contra 25,73 y 25,24 en 2025 (−35,29 % y −33,99 %). El ticket cayó en ambos grupos, más en los nuevos (−50,84 %) que en los recurrentes (−35,80 %).
+- **Cambió el peso de cada grupo en las ventas:** los clientes en su año de alta aportaron $875,9 M en 2025 (53,61 %) y $312,4 M en 2026 (31,27 %): −$563,5 M (−64,33 %), el 88,77 % de la caída total de ventas. Los recurrentes pasaron de $758,0 M a $686,7 M (−$71,3 M, −9,40 %), porque se duplicaron en cantidad. Los grupos no son las mismas personas en ambos años: la tabla compara cada grupo en su año, y no indica por qué cada grupo compró menos.
 
-- **Alcance:** pedidos entregados (`order_status = 'delivered'`), comparando `2026` frente a `2025`.
-- **Métricas de ticket y descuentos:** `Ticket Comercial = Ventas Netas Comerciales / Pedidos`; `UPT = Unidades Totales / Pedidos`; `ASP Neto = Ventas Netas Comerciales / Unidades Totales`; `Tasa de Descuento = Descuentos / Ventas Brutas`.
-- **Carrito y clientes:** `Mono-SKU` corresponde a pedidos con 1 `product_id` distinto; `Clientes Nuevos` son aquellos cuyo primer año de compra entregada coincide con el año analizado, y `Recurrentes` los que ya habían comprado en años anteriores.
+> **Nota metodológica:** base `fact_order_items`, pedidos entregados y no cancelados (la misma de Q2 y Q3.B); las ventas netas y los pedidos coinciden con Q3.A ($1.633,9 M y $999,1 M; 1.581 y 1.649 pedidos). Un cliente es **activo** si compró al menos una vez en el año; **nuevo** si su primera compra del historial es de ese año, y **recurrente** si fue de un año anterior (no implica que haya comprado el año inmediato anterior). La fecha de alta se determina con todo el historial disponible, que comienza en 2024. **Retención** = clientes activos del año anterior que vuelven a comprar ÷ clientes activos del año anterior. **Reactivado** = recurrente que no estaba activo el año anterior, por lo que recurrentes = vuelven a comprar + reactivados (62 = 61 + 1 en 2026). Los pedidos por cliente se calculan sobre los clientes activos de cada año.
 
-<br>
-
-#### 🔹 Puente analítico → Rama de Rentabilidad
-
-Q2 y Q3 cierran la rama comercial: en 2026 hay más pedidos y más clientes activos, pero con carritos más chicos, menor frecuencia anual y menor valor por unidad, mientras que el efecto precio/descuento fue acotado. Como la Ganancia Neta cae más que las ventas (**−65,58 %** frente a **−38,85 %**, Q1), **Q4–Q6** abordan la rentabilidad para explicar qué ocurrió con costos, márgenes y resultado neto.
-
-<br>
-
-</details>
-
-#### ├─ 🔹 Q3 — Descomposición del Ticket Comercial y Comportamiento de Compra por Canal: ¿Por qué cae la facturación por pedido?  
-
-<details>
-<summary><strong>Ver desarrollo de Q3</strong></summary>
-
-<br>
-
-#### 🔹 Síntesis ejecutiva
-
-Entre 2025 y 2026, los pedidos crecieron un 4,30%, pero las Ventas Netas Comerciales cayeron un 38,85%. La explicación está en el deterioro del Ticket Comercial, que disminuyó un 41,37%: en promedio, cada pedido pasó a contener menos unidades y cada unidad generó un menor valor de venta.
-
-Ambos componentes mostraron retrocesos de magnitud similar: las Unidades por Pedido (UPT) cayeron un 23,67% y el Precio Unitario Promedio (ASP) un 23,18%. El fenómeno también se observa en los dos canales. Aunque Online incrementó su participación en los pedidos y registró más operaciones, su ticket cayó un 42,95%. En Físico, tanto los pedidos como el ticket retrocedieron.
-
-Por lo tanto, el deterioro del Ticket Comercial no se limita a un canal específico: se observa tanto en Online como en Físico y responde al retroceso simultáneo de las unidades por pedido y del valor promedio por unidad.
-
-<br>
-
-#### 🔸 Q3.A — Descomposición del Ticket Comercial (UPT vs. ASP)
-
-[Ver Consulta SQL →](./sql_business_analysis/q3a_descomposicion_ticket_comercial.sql) 
-
-#### 🔹 Resultados
-
-**¿Cómo evolucionaron los componentes del Ticket Comercial?**
-
-| Métrica                        |       2024 |       2025 | Var. 2025 |     2026 | Var. 2026 |
-| ------------------------------ | ---------: | ---------: | --------: | -------: | --------: |
-| Pedidos                        |      1.365 |      1.581 |   +15,82% |    1.649 |    +4,30% |
-| Unidades Totales               |      3.946 |      4.746 |   +20,27% |    3.778 |   −20,41% |
-| Ventas Netas Comerciales       | $1.290,5 M | $1.633,9 M |   +26,62% | $999,1 M |   −38,85% |
-| Unidades por Pedido (UPT)      |       2,89 |       3,00 |    +3,81% |     2,29 |   −23,67% |
-| Precio Unitario Promedio (ASP) |   $327.032 |   $344.275 |    +5,27% | $264.456 |   −23,18% |
-| Ticket Promedio Comercial      |   $945.397 | $1.033.477 |    +9,32% | $605.891 |   −41,37% |
-
-#### 🔹 Hallazgos
-
-**1. El deterioro del Ticket Comercial se explica por la caída simultánea de sus dos componentes**
-
-El Ticket Comercial disminuyó un **41,37 %**, pasando de **$1.033.477** en 2025 a **$605.891** en 2026. Esta caída respondió a dos movimientos de magnitud similar: las Unidades por Pedido (UPT) retrocedieron un **23,67 %**, mientras que el Precio Unitario Promedio (ASP) cayó un **23,18 %**. En consecuencia, los pedidos pasaron a contener menos unidades y, además, cada unidad generó un menor valor promedio.
-
-**2. El crecimiento de los pedidos no alcanzó para sostener las ventas**
-
-Aunque la cantidad de pedidos aumentó un **4,30 %**, las unidades totales disminuyeron un **20,41 %** y las Ventas Netas Comerciales cayeron un **38,85 %**. Esto evidencia que el crecimiento de las operaciones no se tradujo en una mayor facturación, debido al menor contenido de unidades por pedido y al retroceso del valor promedio por unidad.
-
-<br>
-
-#### 🔸 Q3.B — Comportamiento de Compra por Canal  
-
-[Ver Consulta SQL →](./sql_business_analysis/q3b_ticket_comercial_canal.sql) 
-
-#### 🔹 Resultados
-
-**¿El deterioro del Ticket Comercial se concentra en algún canal?**
-
-| Canal  |     Pedidos 2025 → 2026 |   Participación en pedidos | UPT (var. interanual) | Ticket Comercial 2025 → 2026 | Var. Ticket | ASP Neto 2025 → 2026 | Var. ASP | Tasa de Descuento 2025 → 2026 |
-| ------ | ----------------------: | -------------------------: | --------------------: | ---------------------------: | ----------: | -------------------: | -------: | ----------------------------: |
-| Online | 1.116 → 1.318 (+18,10%) | 70,59% → 79,93% (+9,34 pp) |               −24,35% |        $1.055.898 → $602.436 |     −42,95% |  $349.876 → $263.879 |  −24,58% |      2,98% → 6,04% (+3,06 pp) |
-| Físico |     465 → 331 (−28,82%) | 29,41% → 20,07% (−9,34 pp) |               −21,60% |          $979.667 → $619.651 |     −36,75% |  $330.584 → $266.716 |  −19,32% |      3,03% → 6,31% (+3,29 pp) |
-
-#### 🔹 Hallazgos
-
-**1. El deterioro del Ticket Comercial se reprodujo en ambos canales**
-
-El Ticket Comercial cayó tanto en Online (**−42,95 %**) como en Físico (**−36,75 %**). En ambos casos, el retroceso estuvo acompañado por una disminución simultánea de las Unidades por Pedido y del ASP Neto. En Online, el UPT cayó un **24,35 %** y el ASP un **24,58 %**; en Físico, las caídas fueron del **21,60 %** y **19,32 %**, respectivamente. Esto confirma que el deterioro no estuvo limitado a un canal específico.
-
-**2. Online ganó participación en los pedidos, mientras que Físico perdió volumen**
-
-La participación de Online en el total de pedidos pasó del **70,59 % al 79,93 %**, aumentando **9,34 puntos porcentuales**. En paralelo, sus pedidos crecieron un **18,10 %**, mientras que los de Físico disminuyeron un **28,82 %**. Sin embargo, el Ticket Comercial cayó en ambos canales, por lo que el cambio en la distribución de los pedidos no evitó el deterioro de la facturación promedio.
-
-**3. El aumento de los descuentos acompañó la caída del ASP Neto en ambos canales**
-
-La tasa de descuento aumentó **3,06 puntos porcentuales** en Online y **3,29 puntos porcentuales** en Físico. En el mismo período, el ASP Neto disminuyó un **24,58 %** y un **19,32 %**, respectivamente. Si bien ambos movimientos coinciden, esta tabla no permite aislar cuánto del retroceso del ASP se explica por los descuentos. Q2 lo acota: a nivel empresa, Precio de Lista y Descuentos se compensaron parcialmente, con un saldo favorable de **+$11,0 M** (Q2.A), mientras que el valor unitario de la canasta de unidades continuas, medido a precios de 2025, cayó **17,40 % en Online y 11,31 % en Físico** (Q2.B). El ASP baja sobre todo porque cambió qué se vende, no porque se cobre menos por lo mismo.
-
-<br>
-
-#### 🔹 Consideraciones metodológicas
-
-* **Ticket Comercial:** se calcula como Ventas Netas Comerciales divididas por la cantidad de pedidos.
-* **Unidades por Pedido (UPT):** representa la cantidad promedio de unidades contenidas en cada pedido.
-* **Precio Unitario Promedio (ASP):** se calcula como Ventas Netas Comerciales divididas por las unidades totales.
-* **Relación entre componentes:** el Ticket Comercial resulta de multiplicar UPT por ASP. Por eso, su variación refleja el efecto conjunto de ambos indicadores.
-* **Análisis por canal:** las participaciones representan la distribución del total de pedidos entre Online y Físico. Las métricas de ticket y ASP se calculan para cada canal por separado.
-* **Variaciones interanuales:** comparan 2025 contra 2024 y 2026 contra 2025, según corresponda. Los cambios expresados en puntos porcentuales (pp) corresponden a diferencias entre tasas o participaciones.
-
-<br>
+---
 
 #### 🔹 Puente analítico → Rama de Rentabilidad
 
-Q2 y Q3 cierran la rama comercial: entre 2025 y 2026 se vendió menos y con un ticket más bajo (menos unidades por pedido y menor valor por unidad), por volumen y composición de las ventas, y no por precios (Q2). Pero la Ganancia Neta cayó más que las ventas (**−65,58 %** frente a **−38,85 %**, Q1). **La Rama de Rentabilidad (Q4–Q6)** investiga por qué: parte de la estructura del P&L, descompone la caída de la Ganancia Bruta y termina con una foto de qué parte de la cartera pierde plata hoy.
+Q2 y Q3 cierran la rama comercial: entre 2025 y 2026 se vendió menos y con un ticket más bajo (pedidos con menos unidades y de menor valor por unidad), por volumen y composición de las ventas y no por precios (Q2); además, la base de clientes creció y se retuvo, pero cada cliente compró con menos frecuencia y por menos valor (Q3). Pero la Ganancia Neta cayó más que las ventas (**−65,58 %** frente a **−38,85 %**, Q1). **La Rama de Rentabilidad (Q4–Q6)** investiga por qué: parte de la estructura del P&L, descompone la caída de la Ganancia Bruta y termina con una foto de qué parte de la cartera pierde plata hoy.
 
 <br>
-
 </details>
 
 #### ├─ 🔹 Q4 — Estructura de Rentabilidad y Ratios P&L: ¿Cómo se deterioró la rentabilidad?
