@@ -367,6 +367,218 @@ Q2 mide cuánto cayeron las Ventas Netas, qué efectos pesan a nivel empresa y c
 
 **¿Cambió el tipo de pedido?** Sí. Los pedidos de una sola unidad pasaron de **27,70 % a 42,15 %** (+14,44 pp) y los de tres o más unidades de **51,17 % a 34,02 %** (−17,15 pp). Pero no fue solo un cambio de composición: el ticket de cada tipo de pedido también cayó (−29,31 % en los de una unidad y −25,17 % en los de tres o más).
 
+**¿La caída se explica por la pérdida de clientes?** No. Los clientes activos subieron de **62 a 99 (+59,68 %)** y la retención fue de **98,39 %**: 61 de los 62 clientes activos en 2025 volvieron a comprar en 2026; la base también creció en cada canal (Online +56,45 %, Físico +51,92 %). Sin embargo, cada cliente realizó menos pedidos: el promedio cayó **34,68 %** (de 25,50 a 16,66) y la mediana **45,83 %** (de 24 a 13), con la mayor caída en Físico (**−53,15 %**, contra **−24,51 %** en Online). También disminuyó la facturación por cliente (**−61,71 %**). Además, los clientes en su año de alta pasaron de aportar el 53,61 % de las ventas al 31,27 %.
+
+**¿Se repite en ambos canales?** Sí, pero con mecanismos distintos. En **Online** los pedidos crecieron **18,10 %** y su participación subió 9,34 pp (de 70,59 % a 79,93 %), pero el ticket cayó **42,95 %**: la caída de ventas (−32,62 %) viene de pedidos más chicos y de menor valor unitario. En **Físico** cayeron los pedidos (**−28,82 %**) y también el ticket (**−36,75 %**), por lo que sus ventas se contrajeron **54,98 %**. En Físico, la caída de pedidos coincide con una menor frecuencia por cliente y no con una base más chica de clientes (Q3.C).
+
+---
+
+#### 🔹 Q3.A — ¿Qué pasó con el ticket? Pedidos × UPT × ASP (2025 vs. 2026)
+
+[Ver Consulta SQL →](./sql_business_analysis/q3a_ticket_comercial.sql)
+
+##### Evolución de los componentes del Ticket Comercial
+
+| Indicador | Total Empresa | Online | Físico |
+| :--- | ---: | ---: | ---: |
+| **Pedidos** | **1.581 → 1.649 (+4,30 %)** | **1.116 → 1.318 (+18,10 %)** | **465 → 331 (−28,82 %)** |
+| Participación en los pedidos | — | 70,59 % → 79,93 % (+9,34 pp) | 29,41 % → 20,07 % (−9,34 pp) |
+| Unidades Totales | 4.746 → 3.778 (−20,40 %) | 3.368 → 3.009 (−10,66 %) | 1.378 → 769 (−44,19 %) |
+| **Unidades por Pedido (UPT)** | **3,00 → 2,29 (−23,68 %)** | **3,02 → 2,28 (−24,35 %)** | **2,96 → 2,32 (−21,60 %)** |
+| **ASP Neto** | **$344.275 → $264.456 (−23,18 %)** | **$349.876 → $263.879 (−24,58 %)** | **$330.584 → $266.716 (−19,32 %)** |
+| **Ticket Comercial** | **$1.033.477 → $605.891 (−41,37 %)** | **$1.055.898 → $602.436 (−42,95 %)** | **$979.667 → $619.651 (−36,75 %)** |
+| Ventas Netas Comerciales | $1.633,9 M → $999,1 M (−38,85 %) | $1.178,38 M → $794,01 M (−32,62 %) | $455,55 M → $205,10 M (−54,98 %) |
+| Tasa de Descuento | 3,0 % → 6,1 % (+3,1 pp) | 2,98 % → 6,04 % (+3,06 pp) | 3,03 % → 6,31 % (+3,29 pp) |
+
+##### Cómo se combinan los componentes (variación 2025 → 2026)
+
+| Variación | Total Empresa | Online | Físico |
+| :--- | ---: | ---: | ---: |
+| Pedidos | +4,30 % | +18,10 % | −28,82 % |
+| × UPT | −23,68 % | −24,35 % | −21,60 % |
+| × ASP Neto | −23,18 % | −24,58 % | −19,32 % |
+| **= Ventas Netas Comerciales** | **−38,85 %** | **−32,62 %** | **−54,98 %** |
+| *Ticket Comercial (UPT × ASP)* | *−41,37 %* | *−42,95 %* | *−36,75 %* |
+
+> **Cómo leer la tabla.** Las ventas se abren en tres factores que se multiplican: *pedidos × UPT × ASP*. Cada variación se pasa a "cuánto queda": −23,68 % es ×0,7632. Total Empresa: 1,0430 × 0,7632 × 0,7682 = 0,6115 (−38,85 %); Online: 1,1810 × 0,7565 × 0,7542 = 0,6738 (−32,62 %); Físico: 0,7118 × 0,7840 × 0,8068 = 0,4502 (−54,98 %). El **Ticket Comercial** es Ventas ÷ Pedidos, o UPT × ASP.
+
+##### Hallazgos Q3.A
+
+- **Los pedidos crecieron, pero las ventas no:** los pedidos subieron 4,30 % mientras las unidades totales cayeron 20,40 % y las Ventas Netas 38,85 %. La caída no viene de tener menos pedidos a nivel empresa, sino de pedidos con menos unidades y de menor valor por unidad.
+- **El ticket cayó por dos componentes de magnitud similar:** UPT −23,68 % y ASP −23,18 %. Ninguno de los dos explica por sí solo la caída del ticket (−41,37 %).
+- **Online y Físico perdieron ventas por mecanismos distintos:** en Online los pedidos crecieron 18,10 % y ganaron 9,34 pp de participación, pero el ticket cayó 42,95 % (UPT −24,35 %, ASP −24,58 %). En Físico se combinaron menos pedidos (−28,82 %) con un ticket menor (−36,75 %; UPT −21,60 %, ASP −19,32 %), y por eso su caída de ventas es la mayor (−54,98 % frente a −32,62 % en Online).
+- **El ASP baja sobre todo por lo que se vende, no por lo que se cobra:** la tasa de descuento subió 3,1 pp (de 3,0 % a 6,1 %) y el ASP bajó 23,18 %, pero esta tabla no permite aislar cuánto corresponde a precios, descuentos o composición. Q2 lo acota: en el puente global, Precio de Lista (+$37,8 M) y Descuentos (−$26,8 M) dejaron un saldo favorable de +$11,0 M, mientras que el valor unitario de la canasta de unidades continuas, a precios netos de 2025, cayó 17,40 % en Online y 11,31 % en Físico (Q2.B). Además, el ASP de las combinaciones continuas cayó **14,75 %** (de ≈$344,5 mil a ≈$293,7 mil), menos que el −23,18 % del total: las 820 unidades de combinaciones nuevas, que generaron $130,5 M, se vendieron a un valor neto promedio de ≈$159,1 mil por unidad y también redujeron el ASP agregado.
+
+> **Nota metodológica:** base `fact_orders`, pedidos entregados. El ASP y el Ticket Comercial usan Ventas Netas Comerciales (antes de devoluciones), la misma base de Q2: las ventas netas ($1.633,9 M y $999,1 M) y las unidades (4.746 y 3.778) coinciden con Q2. La consulta incluye el control `control_vs_items`, que compara las ventas de `fact_orders` con las de `fact_order_items` (entregados y no cancelados) y da 0,00 en las tres filas. Las participaciones son la distribución de los pedidos entre canales; el resto de las métricas se calcula para cada canal por separado.
+
+---
+
+#### 🔹 Q3.B — ¿Cambió el tipo de pedido? Estructura del carrito
+
+[Ver Consulta SQL →](./sql_business_analysis/q3b_estructura_carrito.sql)
+
+##### Tamaño y composición del pedido (2025 → 2026)
+
+| Indicador | Total Empresa | Online | Físico |
+| :--- | ---: | ---: | ---: |
+| **Pedidos de 1 unidad** | **27,70 % → 42,15 % (+14,44 pp)** | **26,97 % → 42,19 % (+15,21 pp)** | **29,46 % → 41,99 % (+12,53 pp)** |
+| Pedidos de 2 unidades | 21,13 % → 23,83 % (+2,70 pp) | 21,42 % → 23,82 % (+2,40 pp) | 20,43 % → 23,87 % (+3,44 pp) |
+| **Pedidos de 3 o más unidades** | **51,17 % → 34,02 % (−17,15 pp)** | **51,61 % → 33,99 % (−17,62 pp)** | **50,11 % → 34,14 % (−15,97 pp)** |
+| Pedidos de un solo producto | 45,35 % → 59,07 % (+13,72 pp) | 45,25 % → 59,64 % (+14,38 pp) | 45,59 % → 56,80 % (+11,21 pp) |
+| Unidades por pedido (UPT) | 3,00 → 2,29 (−23,68 %) | 3,02 → 2,28 (−24,35 %) | 2,96 → 2,32 (−21,60 %) |
+| Productos distintos por pedido | 1,87 → 1,61 | 1,88 → 1,60 | 1,82 → 1,65 |
+
+##### Ticket según el tipo de pedido (2025 → 2026)
+
+| Tipo de pedido | Total Empresa | Online | Físico |
+| :--- | ---: | ---: | ---: |
+| **Ticket promedio** | **$1.033.477 → $605.891 (−41,37 %)** | **$1.055.898 → $602.436 (−42,95 %)** | **$979.667 → $619.651 (−36,75 %)** |
+| 1 unidad | $351.588 → $248.535 (−29,31 %) | $355.165 → $241.311 (−32,06 %) | $343.729 → $277.430 (−19,29 %) |
+| 2 unidades | $703.843 → $459.144 (−34,77 %) | $714.264 → $466.399 (−34,70 %) | $677.625 → $430.306 (−36,50 %) |
+| 3 o más unidades | $1.538.750 → $1.151.407 (−25,17 %) | $1.563.834 → $1.145.965 (−26,72 %) | $1.476.738 → $1.172.985 (−20,57 %) |
+
+##### Hallazgos Q3.B
+
+- **El pedido típico se achicó:** los pedidos de una unidad pasaron de 27,70 % a 42,15 % del total (+14,44 pp) y los de tres o más unidades de 51,17 % a 34,02 % (−17,15 pp). Aumentó también el peso de las compras de un solo producto (45,35 % → 59,07 %, +13,72 pp) y los productos distintos por pedido bajaron de 1,87 a 1,61. Es lo que está detrás de la caída del UPT (−23,68 %).
+- **No fue solo un cambio en el tipo de pedido: cada tipo valió menos.** El ticket cayó dentro de cada tramo: −29,31 % en los pedidos de una unidad, −34,77 % en los de dos y −25,17 % en los de tres o más. Incluso un pedido del mismo tamaño pasó a valer menos, lo que es coherente con el menor valor unitario de la canasta que muestra Q2.
+- **El patrón se repite en ambos canales y es más marcado en Online:** en Online los pedidos de una unidad ganaron 15,21 pp y los de tres o más perdieron 17,62 pp (en Físico, +12,53 pp y −15,97 pp). El ticket de los pedidos de una unidad cayó 32,06 % en Online y 19,29 % en Físico.
+
+> **Nota metodológica:** base `fact_order_items`, pedidos entregados y no cancelados (la misma de Q2). Cada pedido se clasifica por la cantidad total de unidades que contiene; "producto" es un `product_id` y un pedido de un solo producto puede tener varias unidades. El ticket por tipo es el promedio de las Ventas Netas de los pedidos de ese tipo. Las variaciones en pp se calculan sobre los valores sin redondear, por lo que al restar los porcentajes mostrados pueden aparecer diferencias de un centésimo; los pp del tramo de 2 unidades y las variaciones de su ticket se calculan con los valores mostrados.
+
+---
+
+#### 🔹 Q3.C — ¿Quién compra? Clientes, frecuencia y retención
+
+[Ver Consulta SQL →](./sql_business_analysis/q3c_clientes_frecuencia.sql)
+
+La consulta se calcula para Total Empresa y para cada canal. Un cliente puede comprar en los dos canales, por lo que **Online y Físico no suman el Total Empresa**: la primera tabla muestra ese solapamiento.
+
+##### Base de clientes y solapamiento de canales
+
+| Indicador | Total Empresa | Online | Físico |
+| :--- | ---: | ---: | ---: |
+| **Clientes activos** | **62 → 99 (+59,68 %)** | **62 → 97 (+56,45 %)** | **52 → 79 (+51,92 %)** |
+| Nuevos (primera compra de la empresa en el año) | 33 → 37 | 33 → 35 | 26 → 30 |
+| Recurrentes (primera compra en un año anterior) | 29 → 62 | 29 → 62 | 26 → 49 |
+| Compraron solo en ese canal | — | 10 → 20 | 0 → 2 |
+| Compraron en los dos canales | 52 → 77 | — | — |
+
+> **Cómo leer la tabla.** Total Empresa = solo Online + solo Físico + en los dos canales (2026: 20 + 2 + 77 = 99; 2025: 10 + 0 + 52 = 62). «Nuevo» y «recurrente» se definen con la primera compra de la empresa, no con la del canal.
+
+##### Retención y flujo de clientes (2025 → 2026)
+
+| Indicador | Total Empresa | Online | Físico |
+| :--- | ---: | ---: | ---: |
+| Clientes activos del año anterior | 30 → 62 | 30 → 62 | 28 → 52 |
+| Vuelven a comprar en el mismo canal | 29 → 61 | 29 → 61 | 25 → 45 |
+| Siguen en la empresa, pero ya no en ese canal | — | 0 → 0 | 2 → 7 |
+| Dejan de comprar en la empresa | 1 → 1 | 1 → 1 | 1 → 0 |
+| **Retención en el canal** | **96,67 % → 98,39 % (+1,72 pp)** | **96,67 % → 98,39 % (+1,72 pp)** | **89,29 % → 86,54 % (−2,75 pp)** |
+| **Retención en la empresa** | **96,67 % → 98,39 % (+1,72 pp)** | **96,67 % → 98,39 % (+1,72 pp)** | **96,43 % → 100,00 % (+3,57 pp)** |
+| Llegan desde el otro canal | — | 0 → 0 | 1 → 4 |
+| Reactivados | 0 → 1 | 0 → 1 | 0 → 0 |
+
+> **Cómo leer la tabla.** La **retención en el canal** cuenta a un cliente como retenido solo si vuelve a comprar en el mismo canal; la **retención en la empresa** también cuenta a quienes dejan ese canal pero siguen comprando en el otro. En Total Empresa las dos son iguales. «Llegan desde el otro canal» son clientes que el año anterior compraban solo en el otro canal.
+
+##### Frecuencia, ticket y facturación por cliente
+
+| Indicador | Total Empresa | Online | Físico |
+| :--- | ---: | ---: | ---: |
+| Pedidos | 1.581 → 1.649 (+4,30 %) | 1.116 → 1.318 (+18,10 %) | 465 → 331 (−28,82 %) |
+| **Pedidos por cliente (promedio)** | **25,50 → 16,66 (−34,68 %)** | **18,00 → 13,59 (−24,51 %)** | **8,94 → 4,19 (−53,15 %)** |
+| **Pedidos por cliente (mediana)** | **24 → 13 (−45,83 %)** | **18 → 11 (−38,89 %)** | **7,5 → 4 (−46,67 %)** |
+| Ticket Comercial | $1.033.477 → $605.891 (−41,37 %) | $1.055.898 → $602.436 (−42,95 %) | $979.667 → $619.651 (−36,75 %) |
+| **Facturación por cliente** | **$26.353.672 → $10.092.070 (−61,71 %)** | **$19.006.169 → $8.185.677 (−56,93 %)** | **$8.760.485 → $2.596.257 (−70,36 %)** |
+| Ventas Netas Comerciales | $1.633,9 M → $999,1 M (−38,85 %) | $1.178,38 M → $794,01 M (−32,62 %) | $455,55 M → $205,10 M (−54,98 %) |
+
+> En cada canal, los pedidos por cliente y la facturación por cliente se calculan sobre los clientes activos de ese canal.
+
+##### Cómo se combinan los componentes (variación 2025 → 2026)
+
+| Variación | Total Empresa | Online | Físico |
+| :--- | ---: | ---: | ---: |
+| Clientes activos | +59,68 % | +56,45 % | +51,92 % |
+| × Pedidos por cliente | −34,68 % | −24,51 % | −53,15 % |
+| × UPT | −23,68 % | −24,35 % | −21,60 % |
+| × ASP Neto | −23,18 % | −24,58 % | −19,32 % |
+| **= Ventas Netas Comerciales** | −38,85 % | −32,62 % | −54,98 % |
+| *Ticket Comercial (UPT × ASP)* | *−41,37 %* | *−42,95 %* | *−36,75 %* |
+
+> **Cómo leer la tabla.** Las ventas se abren en *clientes activos × pedidos por cliente × ticket*, y el ticket es UPT × ASP (Q3.A). Total Empresa: 1,5968 × 0,6532 × 0,5863 = 0,6115 (−38,85 %); Online: 1,5645 × 0,7549 × 0,5705 = 0,6738 (−32,62 %); Físico: 1,5192 × 0,4685 × 0,6325 = 0,4502 (−54,98 %). La cadena completa es *clientes × pedidos por cliente × UPT × ASP*.
+
+##### Clientes nuevos y recurrentes
+
+| Indicador | Nuevos 2025 | Nuevos 2026 | Recurrentes 2025 | Recurrentes 2026 |
+| :--- | ---: | ---: | ---: | ---: |
+| Clientes | 33 | 37 | 29 | 62 |
+| Pedidos | 849 | 616 | 732 | 1.033 |
+| Pedidos por cliente | 25,73 | 16,65 | 25,24 | 16,66 |
+| Ticket Comercial | $1.031.742 | $507.182 | $1.035.490 | $664.754 |
+| Ventas Netas | $875,9 M | $312,4 M | $758,0 M | $686,7 M |
+| Participación en las ventas | 53,61 % | 31,27 % | 46,39 % | 68,73 % |
+
+<details>
+<summary>Ver Online y Físico</summary>
+<br>
+
+**Online**
+
+| Indicador | Nuevos 2025 | Nuevos 2026 | Recurrentes 2025 | Recurrentes 2026 |
+| :--- | ---: | ---: | ---: | ---: |
+| Clientes | 33 | 35 | 29 | 62 |
+| Pedidos | 610 | 496 | 506 | 822 |
+| Pedidos por cliente | 18,48 | 14,17 | 17,45 | 13,26 |
+| Ticket Comercial | $1.041.084 | $483.365 | $1.073.758 | $674.284 |
+| Ventas Netas | $635,06 M | $239,75 M | $543,32 M | $554,26 M |
+| Participación en las ventas | 53,89 % | 30,19 % | 46,11 % | 69,81 % |
+
+**Físico**
+
+| Indicador | Nuevos 2025 | Nuevos 2026 | Recurrentes 2025 | Recurrentes 2026 |
+| :--- | ---: | ---: | ---: | ---: |
+| Clientes | 26 | 30 | 26 | 49 |
+| Pedidos | 239 | 120 | 226 | 211 |
+| Pedidos por cliente | 9,19 | 4,00 | 8,69 | 4,31 |
+| Ticket Comercial | $1.007.901 | $605.623 | $949.810 | $627.628 |
+| Ventas Netas | $240,89 M | $72,67 M | $214,66 M | $132,43 M |
+| Participación en las ventas | 52,88 % | 35,43 % | 47,12 % | 64,57 % |
+
+</details>
+
+##### Hallazgos Q3.C
+
+- **La base de clientes creció y la retención fue alta, también dentro de cada canal:** los activos pasaron de 62 a 99 (+59,68 %) y la retención fue de 98,39 % (96,67 % en 2025): de los 62 clientes activos en 2025, 61 compraron en 2026. Hubo un cliente perdido y un cliente reactivado. La base creció en los dos canales (Online +56,45 %, Físico +51,92 %), por lo que la caída de ventas no se explica por una reducción de la base de clientes, ni en el total ni en ningún canal.
+- **Los canales no son bases de clientes separadas:** en 2025 los 62 clientes activos compraron en Online y 52 (83,87 %) también en Físico; en 2026, 97 de los 99 compraron en Online, 79 en Físico y 77 (77,78 %) en los dos. Solo 2 clientes compraron únicamente en Físico. Por eso los canales no suman al total y la retención se mide de dos maneras.
+- **La frecuencia cayó en los dos canales, y mucho más en Físico:** los pedidos por cliente bajaron 24,51 % en Online (18,00 → 13,59; mediana 18 → 11) y 53,15 % en Físico (8,94 → 4,19; mediana 7,5 → 4). Como la base de Físico creció 51,92 % (52 → 79), la caída de sus pedidos (−28,82 %) coincide con una frecuencia mucho menor por cliente y no con una base más chica. Tampoco se reduce a pedidos que cambiaron de canal: la frecuencia total por cliente también cayó (−34,68 %).
+- **El factor que más pesa es distinto en cada canal:** en Online pesa más el ticket (−42,95 %) que la frecuencia (−24,51 %), con una base de clientes que creció 56,45 %; en Físico pesa más la frecuencia (−53,15 %) que el ticket (−36,75 %). La facturación por cliente cayó 56,93 % en Online y 70,36 % en Físico.
+- **La retención de Físico baja por clientes que pasan a Online, no por clientes perdidos:** en el canal fue de 89,29 % a 86,54 % (−2,75 pp), pero en la empresa de 96,43 % a 100,00 %. De los 52 clientes de Físico de 2025, 45 volvieron a Físico y 7 compraron solo en Online; ninguno dejó de comprar en la empresa. En sentido contrario, 4 de los 79 clientes de Físico de 2026 compraban solo en Online el año anterior. Es un movimiento de pocos clientes, y la tabla no mide cuántos pedidos se trasladaron ni por qué.
+- **La frecuencia cayó tanto en clientes nuevos como en recurrentes, en ambos canales:** en el total, los nuevos realizaron 16,65 pedidos por cliente en 2026, frente a 25,73 en 2025 (−35,29 %), y los recurrentes pasaron de 25,24 a 16,66 (−33,99 %). En Online, los nuevos bajaron 23,33 % (18,48 → 14,17) y los recurrentes 24,02 % (17,45 → 13,26); en Físico, los nuevos 56,49 % (9,19 → 4,00) y los recurrentes 50,46 % (8,69 → 4,31). El ticket cayó en todos los grupos, y más en los nuevos: −50,84 % contra −35,80 % en el total, −53,57 % contra −37,20 % en Online y −39,91 % contra −33,92 % en Físico.
+- **Cambió el peso de cada grupo en las ventas:** los clientes en su año de alta aportaron $875,9 M en 2025 (53,61 %) y $312,4 M en 2026 (31,27 %): −$563,5 M (−64,33 %), el 88,77 % de la caída total de ventas. Los recurrentes pasaron de $758,0 M a $686,7 M (−$71,3 M, −9,40 %), pese a que su cantidad más que se duplicó (29 → 62). En Online, los recurrentes no cayeron ($543,32 M → $554,26 M, +2,01 %) y los nuevos bajaron −$395,31 M, más que la caída total del canal (−$384,37 M); en Físico, los nuevos explican el 67,17 % de la caída (−$168,21 M) y los recurrentes el 32,83 % (−$82,23 M). Los grupos no son las mismas personas en ambos años: la tabla compara cada grupo en su año, y no indica por qué cada grupo compró menos.
+
+> **Nota metodológica:** base `fact_order_items`, pedidos entregados y no cancelados (la misma de Q2 y Q3.B). Las ventas netas y los pedidos de cada segmento coinciden con Q3.A (Total Empresa: $1.633,9 M y $999,1 M, 1.581 y 1.649 pedidos; Online: 1.116 y 1.318; Físico: 465 y 331), y la consulta incluye cuatro controles (pedidos y ventas contra `fact_orders`, y cierre del flujo de clientes) que dan 0 en todas las filas. Un cliente es **activo** en un segmento si compró al menos una vez en el año en ese canal (o en cualquiera, para Total Empresa); es **nuevo** si su primera compra del historial en cualquier canal es de ese año, y **recurrente** si fue de un año anterior (no implica que haya comprado el año inmediato anterior). La fecha de alta se determina con todo el historial disponible, que comienza en 2024 y se usa para la retención de 2025. **Retención en el canal** = clientes activos del año anterior en el canal que vuelven a comprar en el mismo canal ÷ clientes activos del año anterior en el canal; **retención en la empresa** suma a los que pasan a comprar solo en el otro canal. **Reactivado** = recurrente que no compró en ningún canal el año anterior. En Total Empresa, recurrentes = vuelven a comprar + reactivados (62 = 61 + 1 en 2026); en cada canal, recurrentes = vuelven a comprar + llegan desde el otro canal + reactivados (Físico 2026: 49 = 45 + 4 + 0). Los pedidos por cliente se calculan sobre los clientes activos de cada segmento y año. La **mediana de pedidos por cliente** es el valor central de la cantidad de pedidos de cada cliente activo en el año; complementa al promedio porque la distribución es asimétrica. Los porcentajes de solapamiento, las variaciones de pedidos por cliente de nuevos y recurrentes y las diferencias en millones se calculan sobre los valores sin redondear de la consulta.
+
+---
+
+#### 🔹 Puente analítico → Rama de Rentabilidad
+
+Q2 y Q3 cierran la rama comercial: entre 2025 y 2026 se vendió menos y con un ticket más bajo (pedidos con menos unidades y de menor valor por unidad), por volumen y composición de las ventas y no por precios (Q2); además, la base de clientes creció y se retuvo, también dentro de cada canal, pero cada cliente compró con menos frecuencia y por menos valor (Q3). Pero la Ganancia Neta cayó más que las ventas (**−65,58 %** frente a **−38,85 %**, Q1). **La Rama de Rentabilidad (Q4–Q6)** investiga por qué: parte de la estructura del P&L, descompone la caída de la Ganancia Bruta y termina con una foto de qué parte de la cartera pierde plata hoy.
+
+<br>
+</details>
+
+#### ├─ 🔹 Q3 — Ticket Comercial, Estructura del Pedido y Comportamiento de Compra: ¿Por qué cae la facturación por pedido?
+
+<details>
+<summary><strong>Ver desarrollo de Q3</strong></summary>
+
+<br>
+
+#### 🔹 Síntesis ejecutiva
+
+**¿Qué pasó con el ticket?** Entre 2025 y 2026 los pedidos crecieron **4,30 %** (de 1.581 a 1.649), pero las Ventas Netas cayeron **38,85 %**. La explicación está en el **Ticket Comercial**, que bajó **41,37 %** (de $1.033.477 a $605.891): cada pedido pasó a contener menos unidades (**UPT −23,68 %**, de 3,00 a 2,29) y cada unidad generó menos valor (**ASP −23,18 %**, de $344.275 a $264.456). Las ventas son el producto de los tres factores: 1,0430 × 0,7632 × 0,7682 = 0,6115, es decir, −38,85 %.
+
+**¿Cambió el tipo de pedido?** Sí. Los pedidos de una sola unidad pasaron de **27,70 % a 42,15 %** (+14,44 pp) y los de tres o más unidades de **51,17 % a 34,02 %** (−17,15 pp). Pero no fue solo un cambio de composición: el ticket de cada tipo de pedido también cayó (−29,31 % en los de una unidad y −25,17 % en los de tres o más).
+
 **¿La caída se explica por la pérdida de clientes?** No. Los clientes activos subieron de **62 a 99 (+59,68 %)** y la retención fue de **98,39 %**: 61 de los 62 clientes activos en 2025 volvieron a comprar en 2026. Sin embargo, cada cliente realizó menos pedidos: el promedio cayó **34,68 %** (de 25,50 a 16,66) y la mediana **45,83 %** (de 24 a 13). También disminuyó la facturación por cliente (**−61,71 %**). Además, los clientes en su año de alta pasaron de aportar el 53,61 % de las ventas al 31,27 %.
 
 **¿Se repite en ambos canales?** Sí, pero con mecanismos distintos. En **Online** los pedidos crecieron **18,10 %** y su participación subió 9,34 pp (de 70,59 % a 79,93 %), pero el ticket cayó **42,95 %**: la caída de ventas (−32,62 %) viene de pedidos más chicos y de menor valor unitario. En **Físico** cayeron los pedidos (**−28,82 %**) y también el ticket (**−36,75 %**), por lo que sus ventas se contrajeron **54,98 %**.
