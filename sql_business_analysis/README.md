@@ -1117,7 +1117,7 @@ Entre los 44 productos continuos con LFL, el aumento del costo unitario va de **
 
 <br>
 
-#### 🔹 Síntesis
+#### 🔹 Síntesis ejecutiva
 
 Q4 mostró que el margen neto de la empresa cayó de **16,89% en el 1S a 2,30% en el 2S**. Q5 explicó el deterioro del margen bruto: principalmente, costos que aumentaron sin que el precio neto los acompañara, junto con la mezcla de productos. **Q6 localiza ese deterioro en la cartera del 2S: identifica qué segmentos pierden dinero, qué categorías concentran las pérdidas y qué productos las explican.**
 
@@ -1130,7 +1130,7 @@ La lectura principal es que **el deterioro está concentrado en determinados seg
 
 <br>
 
-#### 🔸 Criterio de clasificación
+#### Criterio de clasificación
 
 La unidad de análisis es el **segmento producto × canal**. Se clasifica cada segmento con sus resultados del 2S, antes de agregarlo por canal o categoría:
 
@@ -1143,13 +1143,13 @@ La unidad de análisis es el **segmento producto × canal**. Se clasifica cada s
 
 > *Ganancia Bruta = Ventas Netas Finales − Costo de Ventas. Ganancia Neta = Ganancia Bruta − costo logístico asignado. En esta investigación, «Ganancia Neta» descuenta el flete, pero no otros gastos operativos de la empresa.*
 
-<br>
+---
 
-#### 🔸 Q6.A — ¿Qué parte de la cartera pierde plata? Cuadrantes de salud de la empresa y por canal
+#### 🔹 Q6.A — ¿Qué parte de la cartera pierde plata? Cuadrantes de salud de la empresa y por canal?
 
 [Ver Consulta SQL →](./sql_business_analysis/q6a_cuadrantes_salud_2s.sql)
 
-##### Resultados — Total empresa
+##### Cuadrantes Total Empresa
 
 | Cuadrante | Segmentos | Ventas netas | Ganancia Bruta | Costo logístico | Ganancia Neta | Margen Bruto | Margen Neto | % facturación | % del flete |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -1161,7 +1161,7 @@ La unidad de análisis es el **segmento producto × canal**. Se clasifica cada s
 | *Subtotal resto (C3 + C4)* | **55** | **$248,37 M** | **+$30,08 M** | **$8,17 M** | **+$21,91 M** | +12,11% | +8,82% | **65,77%** | **54,32%** |
 | **Total empresa** | **86** | **$377,64 M** | **+$23,71 M** | **$15,04 M** | **+$8,67 M** | **+6,28%** | **+2,30%** | **100,00%** | **100,00%** |
 
-##### Resultados — Por canal
+##### Cuadrantes por Canal
 
 | Canal | Cuadrante | Segmentos | % ventas del canal | Margen Bruto | Peso del flete | Margen Neto | Ganancia Neta |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -1177,7 +1177,7 @@ La unidad de análisis es el **segmento producto × canal**. Se clasifica cada s
 
 > *Físico no tiene costo logístico en el dataset; por eso su margen bruto coincide con el margen neto y no presenta segmentos C2. Las ventas Online son $300,06 M (79,5% de la empresa) y las de Físico $77,58 M.*
 
-##### Hallazgos
+##### 🔹 Hallazgos Q6.A
 
 **1. Los segmentos críticos pierden más de lo que gana toda la empresa.**
 
@@ -1191,9 +1191,9 @@ Los **23 segmentos C1** tienen una Ganancia Bruta conjunta de **−$8,09 M**. El
 
 Online tiene **20 segmentos críticos de 46 (43,5%)** y pierde **−$11,23 M**. Físico tiene **11 de 40 (27,5%)** y pierde **−$2,01 M**, sin costo logístico. Los segmentos críticos representan una proporción parecida de las ventas de cada canal (**35,0% Online y 31,2% Físico**). En C1, los márgenes brutos son casi iguales (−8,20% y −8,31%), pero Online termina con un margen neto de −13,52% por el flete. En el total del canal, Online tiene mejor margen bruto que Físico (6,47% contra 5,52%), pero peor margen neto (1,46% contra 5,52%).
 
-<br>
+---
 
-#### 🔸 Q6.B — ¿Qué categorías generan y cuáles destruyen rentabilidad?
+#### 🔹 Q6.B — ¿Qué categorías generan y cuáles destruyen rentabilidad?
 
 [Ver Consulta SQL →](./sql_business_analysis/q6b_rentabilidad_categoria.sql)
 
@@ -1213,7 +1213,7 @@ La lectura consolidada muestra cuánto aporta cada categoría al resultado de la
 
 > *El aporte al resultado empresa se calcula sobre los +$8,67 M finales. Por eso las categorías que pierden tienen un aporte negativo y las participaciones positivas, sumadas, superan el 100%. El % de pérdida crítica se calcula sobre los −$13,23 M de los segmentos C1 + C2.*
 
-##### Hallazgos
+##### 🔹 Hallazgos Q6.B
 
 **1. Audio concentra la mayor pérdida crítica, aunque la categoría completa es rentable.**
 
@@ -1253,9 +1253,9 @@ El detalle por canal muestra que **Audio Online, TV y Video Online, Accesorios O
 
 Aunque hay 31 segmentos críticos, solo **tres de las doce combinaciones categoría × canal** terminan con Ganancia Neta negativa: **Accesorios Online (−$1,38 M), TV y Video Online (−$0,88 M) y TV y Video Físico (−$0,32 M)**. En conjunto pierden **−$2,59 M**. No hay contradicción: cada combinación también incluye segmentos C3 y C4 que compensan parte de las pérdidas. Por eso el análisis necesita bajar hasta producto × canal.
 
-<br>
+---
 
-#### 🔸 Q6.C — ¿Qué productos explican las pérdidas?
+#### 🔹 Q6.C — ¿Qué productos explican las pérdidas?
 
 [Ver Consulta SQL →](./sql_business_analysis/q6c_productos_criticos_2s.sql)
 
@@ -1272,7 +1272,7 @@ El ranking se construye con los segmentos C1 y C2 del 2S, ordenados por Ganancia
 | 5 | TV y Video | **TCL Monitor TV 19** | Físico | Continuo | $7,02 M | 7,76% → −13,22% | 7,76% → −13,22% | **−$0,93 M** | 64,72% |
 | 6 | Audio | **Edifier Auriculares 29** | Online | Continuo | $8,44 M | 12,32% → −0,60% | 7,19% → −10,36% | **−$0,87 M** | **71,33%** |
 
-##### Hallazgos
+##### 🔹 Hallazgos Q6.C
 
 **1. Seis segmentos explican el 71,33% de la pérdida crítica.**
 
@@ -1327,9 +1327,9 @@ Los **27 segmentos continuos** explican aproximadamente **−$9,63 M (73%)**. **
 
 </details>
 
-<br>
+---
 
-#### 🔸 Profundización complementaria — ¿Qué papel juega el flete?
+#### 🔹 Profundización complementaria — ¿Qué papel juega el flete?
 
 Este análisis amplía Q6.A: compara el peso del flete entre semestres y muestra en qué categorías Online tiene mayor incidencia. No reemplaza la clasificación por producto × canal; ayuda a explicar uno de los factores que agrava las pérdidas.
 
@@ -1352,7 +1352,7 @@ Este análisis amplía Q6.A: compara el peso del flete entre semestres y muestra
 
 > *El flete de cada pedido se distribuye entre sus productos en proporción al valor neto de descuentos y no se reduce por devoluciones. El flete asociado a unidades devueltas es una estimación: supone que el costo de envío de cada línea se reparte de manera uniforme entre sus unidades.*
 
-<br>
+---
 
 #### 🔹 Notas metodológicas y límites de lectura
 
@@ -1365,7 +1365,7 @@ Este análisis amplía Q6.A: compara el peso del flete entre semestres y muestra
 7. **Cartera observada.** Solo aparecen segmentos con ventas netas materiales en el 2S. Los productos o segmentos sin ventas en ese semestre no forman parte de esta foto.
 8. **Estado del segmento.** «Continuo» significa que el mismo producto × canal tuvo ventas materiales en el 1S. «Nuevo en 2S» significa que esa combinación no tuvo ventas en el 1S; no implica necesariamente que el producto completo sea nuevo en el catálogo.
 
-<br>
+---
 
 #### 🔹 Puente analítico → Conclusiones generales
 
