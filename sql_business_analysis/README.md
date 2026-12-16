@@ -1110,6 +1110,272 @@ Entre los 44 productos continuos con LFL, el aumento del costo unitario va de **
 <br>
 </details>
 
+#### ├─ 🔹 Q6 — Foto de rentabilidad del 2S 2026: ¿dónde se pierde plata y quiénes son los responsables?
+
+<details>
+<summary><strong>Ver desarrollo de Q6</strong></summary>
+
+<br>
+
+#### 🔹 Síntesis
+
+Q4 mostró que el margen neto de la empresa cayó de **16,89% en el 1S a 2,30% en el 2S**. Q5 explicó el deterioro del margen bruto: principalmente, costos que aumentaron sin que el precio neto los acompañara, junto con la mezcla de productos. **Q6 localiza ese deterioro en la cartera del 2S: identifica qué segmentos pierden dinero, qué categorías concentran las pérdidas y qué productos las explican.**
+
+- **Dimensión del problema:** **31 de 86 segmentos producto × canal (36%)** pierden **$13,23 M**. Representan el **34,23% de las ventas** y pierden más que los **$8,67 M** que gana la empresa en el semestre.
+- **Vía de pérdida:** 23 segmentos C1 ya tienen Ganancia Bruta negativa y terminan perdiendo **$12,04 M netos (91% de la pérdida crítica)**. Otros 8 segmentos C2 tienen Ganancia Bruta positiva, pero el flete la supera y dejan **−$1,20 M (9%)**.
+- **Canal:** Online concentra **20 de los 31 segmentos críticos** y el **84,8% de su pérdida (−$11,23 M)**. Físico tiene 11 segmentos críticos y pierde **−$2,01 M**; no tiene flete.
+- **Categorías y productos:** Audio concentra la mayor pérdida de segmentos críticos (**−$4,47 M; 33,8%**), aunque la categoría completa sigue siendo rentable (**+$3,05 M**). Los **seis segmentos más deficitarios explican el 71,3%** de la pérdida crítica.
+
+La lectura principal es que **el deterioro está concentrado en determinados segmentos producto × canal**. El margen bruto negativo explica la mayor parte de la pérdida; el flete agrava el resultado, sobre todo en Online.
+
+<br>
+
+#### 🔸 Criterio de clasificación
+
+La unidad de análisis es el **segmento producto × canal**. Se clasifica cada segmento con sus resultados del 2S, antes de agregarlo por canal o categoría:
+
+| Cuadrante | Condición | Interpretación |
+| :--- | :--- | :--- |
+| 🔴 **C1: Destructor Bruto** | Ganancia Bruta < 0 | Vende por debajo del costo, antes de descontar el flete. |
+| 🟠 **C2: Fuga Logística** | Ganancia Bruta ≥ 0 y Ganancia Neta < 0 | Tiene margen bruto positivo, pero el flete lo consume. |
+| 🟡 **C3: Margen Neto Bajo** | Margen neto ≥ 0% y ≤ 10% | No pierde dinero después del flete, pero tiene poco margen. |
+| 🟢 **C4: Cartera Sostenible** | Margen neto > 10% | Conserva un margen neto superior al 10%. |
+
+> *Ganancia Bruta = Ventas Netas Finales − Costo de Ventas. Ganancia Neta = Ganancia Bruta − costo logístico asignado. En esta investigación, «Ganancia Neta» descuenta el flete, pero no otros gastos operativos de la empresa.*
+
+<br>
+
+#### 🔸 Q6.A — ¿Qué parte de la cartera pierde plata? Cuadrantes de salud de la empresa y por canal
+
+[Ver Consulta SQL →](./sql_business_analysis/q6a_cuadrantes_salud_2s.sql)
+
+##### Resultados — Total empresa
+
+| Cuadrante | Segmentos | Ventas netas | Ganancia Bruta | Costo logístico | Ganancia Neta | Margen Bruto | Margen Neto | % facturación | % del flete |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 🔴 **C1: Destructor Bruto** | 23 | $98,36 M | −$8,09 M | $3,95 M | **−$12,04 M** | −8,23% | −12,24% | 26,05% | 26,25% |
+| 🟠 **C2: Fuga Logística** | 8 | $30,92 M | +$1,73 M | $2,92 M | **−$1,20 M** | +5,58% | −3,87% | 8,19% | 19,43% |
+| 🟡 **C3: Margen Neto Bajo** | 25 | $169,93 M | +$15,25 M | $6,17 M | **+$9,08 M** | +8,97% | +5,35% | 45,00% | 41,00% |
+| 🟢 **C4: Cartera Sostenible** | 30 | $78,44 M | +$14,83 M | $2,00 M | **+$12,82 M** | +18,90% | +16,35% | 20,77% | 13,32% |
+| *Subtotal críticos (C1 + C2)* | **31** | **$129,27 M** | **−$6,37 M** | **$6,87 M** | **−$13,23 M** | −4,92% | −10,24% | **34,23%** | **45,68%** |
+| *Subtotal resto (C3 + C4)* | **55** | **$248,37 M** | **+$30,08 M** | **$8,17 M** | **+$21,91 M** | +12,11% | +8,82% | **65,77%** | **54,32%** |
+| **Total empresa** | **86** | **$377,64 M** | **+$23,71 M** | **$15,04 M** | **+$8,67 M** | **+6,28%** | **+2,30%** | **100,00%** | **100,00%** |
+
+##### Resultados — Por canal
+
+| Canal | Cuadrante | Segmentos | % ventas del canal | Margen Bruto | Peso del flete | Margen Neto | Ganancia Neta |
+| :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| **Online** | 🔴 C1: Destructor Bruto | 12 | 24,72% | −8,20% | 5,32% | −13,52% | **−$10,03 M** |
+| **Online** | 🟠 C2: Fuga Logística | 8 | 10,30% | +5,58% | 9,45% | −3,87% | **−$1,20 M** |
+| **Online** | 🟡 C3: Margen Neto Bajo | 14 | 49,96% | +9,46% | 4,11% | +5,35% | +$8,01 M |
+| **Online** | 🟢 C4: Cartera Sostenible | 12 | 15,01% | +21,32% | 4,45% | +16,87% | +$7,60 M |
+| **Online** | *Total Online* | **46** | **100,00%** | **+6,47%** | **5,01%** | **+1,46%** | **+$4,39 M** |
+| **Físico** | 🔴 C1: Destructor Bruto | 11 | 31,16% | −8,31% | — | −8,31% | **−$2,01 M** |
+| **Físico** | 🟡 C3: Margen Neto Bajo | 11 | 25,81% | +5,35% | — | +5,35% | +$1,07 M |
+| **Físico** | 🟢 C4: Cartera Sostenible | 18 | 43,04% | +15,64% | — | +15,64% | +$5,22 M |
+| **Físico** | *Total Físico* | **40** | **100,00%** | **+5,52%** | **—** | **+5,52%** | **+$4,29 M** |
+
+> *Físico no tiene costo logístico en el dataset; por eso su margen bruto coincide con el margen neto y no presenta segmentos C2. Las ventas Online son $300,06 M (79,5% de la empresa) y las de Físico $77,58 M.*
+
+##### Hallazgos
+
+**1. Los segmentos críticos pierden más de lo que gana toda la empresa.**
+
+Los **31 segmentos C1 y C2** representan el **36% de la cartera** y el **34,23% de la facturación**, pero pierden **$13,23 M**. Los otros 55 segmentos generan **+$21,91 M**; al descontar la pérdida de los críticos, la empresa termina con **+$8,67 M**.
+
+**2. La vía principal es vender por debajo del costo; el flete agrava la pérdida.**
+
+Los **23 segmentos C1** tienen una Ganancia Bruta conjunta de **−$8,09 M**. El flete agrega **$3,95 M** y lleva su pérdida neta a **−$12,04 M**, el **91% de la pérdida crítica**. En C2 ocurre lo contrario: los 8 segmentos conservan **+$1,73 M** de Ganancia Bruta, pero soportan **$2,92 M** de flete y terminan en **−$1,20 M**.
+
+**3. Online concentra la pérdida y el flete amplía la brecha entre canales.**
+
+Online tiene **20 segmentos críticos de 46 (43,5%)** y pierde **−$11,23 M**. Físico tiene **11 de 40 (27,5%)** y pierde **−$2,01 M**, sin costo logístico. Los segmentos críticos representan una proporción parecida de las ventas de cada canal (**35,0% Online y 31,2% Físico**). En C1, los márgenes brutos son casi iguales (−8,20% y −8,31%), pero Online termina con un margen neto de −13,52% por el flete. En el total del canal, Online tiene mejor margen bruto que Físico (6,47% contra 5,52%), pero peor margen neto (1,46% contra 5,52%).
+
+<br>
+
+#### 🔸 Q6.B — ¿Qué categorías generan y cuáles destruyen rentabilidad?
+
+[Ver Consulta SQL →](./sql_business_analysis/q6b_rentabilidad_categoria.sql)
+
+La lectura consolidada muestra cuánto aporta cada categoría al resultado de la empresa y separa la ganancia o pérdida de sus segmentos críticos del resultado del resto de la cartera.
+
+##### Resultados — Categorías consolidadas
+
+| Categoría | Críticos / segmentos | % ventas empresa | Ganancia Neta categoría | Aporte al resultado empresa | Ganancia Neta críticos | % pérdida crítica | Ganancia Neta resto |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Audio | 6 / 15 | 28,95% | **+$3,05 M** | +35,16% | −$4,47 M | **33,79%** | +$7,52 M |
+| TV y Video | 5 / 11 | 30,59% | **−$1,20 M** | −13,85% | −$4,15 M | **31,38%** | +$2,95 M |
+| Accesorios | 8 / 19 | 8,34% | **−$1,17 M** | −13,51% | −$2,32 M | **17,51%** | +$1,15 M |
+| Hogar | 5 / 12 | 15,55% | **+$2,42 M** | +27,88% | −$1,40 M | **10,57%** | +$3,82 M |
+| Computación | 5 / 19 | 12,32% | **+$4,18 M** | +48,19% | −$0,71 M | **5,33%** | +$4,89 M |
+| Telefonía | 2 / 10 | 4,25% | **+$1,40 M** | +16,12% | −$0,19 M | **1,42%** | +$1,59 M |
+| **Total empresa** | **31 / 86** | **100,00%** | **+$8,67 M** | **100,00%** | **−$13,23 M** | **100,00%** | **+$21,91 M** |
+
+> *El aporte al resultado empresa se calcula sobre los +$8,67 M finales. Por eso las categorías que pierden tienen un aporte negativo y las participaciones positivas, sumadas, superan el 100%. El % de pérdida crítica se calcula sobre los −$13,23 M de los segmentos C1 + C2.*
+
+##### Hallazgos
+
+**1. Audio concentra la mayor pérdida crítica, aunque la categoría completa es rentable.**
+
+Sus **6 segmentos críticos pierden −$4,47 M**, el **33,79%** de toda la pérdida crítica. Sin embargo, los otros 9 segmentos generan **+$7,52 M**, por lo que Audio termina aportando **+$3,05 M** al resultado de la empresa. Es el ejemplo más claro de cómo el promedio de una categoría puede ocultar productos problemáticos.
+
+**2. TV y Video y Accesorios son las dos categorías que terminan en pérdida.**
+
+En TV y Video, los segmentos críticos pierden **−$4,15 M** y el resto recupera **+$2,95 M**: la categoría cierra en **−$1,20 M**. En Accesorios, los críticos pierden **−$2,32 M** y el resto aporta **+$1,15 M**, dejando un resultado de **−$1,17 M**.
+
+**3. Computación es la categoría que más aporta al resultado de la empresa.**
+
+Genera **+$4,18 M**, el **48,19%** de la ganancia neta total. Sus cinco segmentos críticos pierden **−$0,71 M**, mientras que los otros catorce generan **+$4,89 M**. Telefonía también presenta pocas pérdidas críticas: dos segmentos que restan **−$0,19 M**.
+
+##### Detalle desplegable — Categoría × canal
+
+<details>
+<summary>Ver las 12 combinaciones de categoría y canal</summary>
+
+| Categoría | Canal | Críticos / segmentos | Ganancia Neta categoría × canal | Ganancia Neta críticos | % pérdida crítica |
+| :--- | :--- | ---: | ---: | ---: | ---: |
+| Audio | Online | 3 / 8 | +$1,57 M | −$4,02 M | 30,37% |
+| TV y Video | Online | 3 / 6 | −$0,88 M | −$3,09 M | 23,36% |
+| Accesorios | Online | 6 / 10 | −$1,38 M | −$2,14 M | 16,14% |
+| Hogar | Online | 4 / 7 | +$1,34 M | −$1,30 M | 9,80% |
+| TV y Video | Físico | 2 / 5 | −$0,32 M | −$1,06 M | 8,02% |
+| Computación | Online | 3 / 10 | +$3,06 M | −$0,58 M | 4,35% |
+| Audio | Físico | 3 / 7 | +$1,48 M | −$0,45 M | 3,42% |
+| Accesorios | Físico | 2 / 9 | +$0,21 M | −$0,18 M | 1,36% |
+| Computación | Físico | 2 / 9 | +$1,12 M | −$0,13 M | 0,97% |
+| Telefonía | Online | 1 / 5 | +$0,69 M | −$0,11 M | 0,80% |
+| Hogar | Físico | 1 / 5 | +$1,08 M | −$0,10 M | 0,77% |
+| Telefonía | Físico | 1 / 5 | +$0,71 M | −$0,08 M | 0,62% |
+
+</details>
+
+El detalle por canal muestra que **Audio Online, TV y Video Online, Accesorios Online y Hogar Online concentran cerca del 80% de la pérdida crítica**. Accesorios Online tiene la mayor proporción de segmentos críticos: **6 de sus 10 segmentos (60%)**.
+
+Aunque hay 31 segmentos críticos, solo **tres de las doce combinaciones categoría × canal** terminan con Ganancia Neta negativa: **Accesorios Online (−$1,38 M), TV y Video Online (−$0,88 M) y TV y Video Físico (−$0,32 M)**. En conjunto pierden **−$2,59 M**. No hay contradicción: cada combinación también incluye segmentos C3 y C4 que compensan parte de las pérdidas. Por eso el análisis necesita bajar hasta producto × canal.
+
+<br>
+
+#### 🔸 Q6.C — ¿Qué productos explican las pérdidas?
+
+[Ver Consulta SQL →](./sql_business_analysis/q6c_productos_criticos_2s.sql)
+
+El ranking se construye con los segmentos C1 y C2 del 2S, ordenados por Ganancia Neta. Se conserva el canal porque un mismo producto puede tener resultados distintos en Online y Físico.
+
+##### Los seis segmentos que más pierden
+
+| # | Categoría | Producto | Canal | Estado | Ventas 2S | Margen Bruto 1S → 2S | Margen Neto 1S → 2S | Ganancia Neta 2S | % acumulado |
+| ---: | :--- | :--- | :--- | :--- | ---: | :---: | :---: | ---: | ---: |
+| 1 | TV y Video | **TCL Monitor TV 19** | Online | Continuo | $19,44 M | 7,34% → −12,67% | 6,69% → −13,86% | **−$2,70 M** | 20,37% |
+| 2 | Audio | **Edifier Auriculares 32** | Online | Nuevo en 2S | $18,34 M | — → −8,97% | — → −14,44% | **−$2,65 M** | 40,38% |
+| 3 | Accesorios | **Anker Hub USB 36** | Online | Continuo | $6,59 M | 2,56% → −9,52% | −1,32% → −17,42% | **−$1,15 M** | 49,05% |
+| 4 | Hogar | **Liliana Ventilador 47** | Online | Continuo | $6,45 M | 5,57% → −6,57% | 0,92% → −17,77% | **−$1,15 M** | 57,71% |
+| 5 | TV y Video | **TCL Monitor TV 19** | Físico | Continuo | $7,02 M | 7,76% → −13,22% | 7,76% → −13,22% | **−$0,93 M** | 64,72% |
+| 6 | Audio | **Edifier Auriculares 29** | Online | Continuo | $8,44 M | 12,32% → −0,60% | 7,19% → −10,36% | **−$0,87 M** | **71,33%** |
+
+##### Hallazgos
+
+**1. Seis segmentos explican el 71,33% de la pérdida crítica.**
+
+Los seis primeros acumulan aproximadamente **−$9,44 M** sobre los **−$13,23 M** de pérdida crítica. TCL Monitor TV 19 aparece en ambos canales: pierde **−$2,70 M en Online** y **−$0,93 M en Físico**. Por eso conviene conservar producto × canal en el ranking y no consolidar los canales para clasificar.
+
+**2. Dos productos que no tenían ventas en el 1S entraron con margen bruto negativo.**
+
+Edifier Auriculares 32 y Dell Teclado 3 aparecen en cuatro segmentos nuevos en 2S (dos canales por producto). En conjunto venden **$24,85 M** y pierden aproximadamente **−$3,60 M**, el **27% de la pérdida crítica**. Los márgenes brutos del 2S son negativos en ambos canales: Edifier, −8,97% Online y −9,31% Físico; Dell, −17,00% Online y −23,01% Físico.
+
+**3. La mayor parte de la pérdida viene de segmentos que ya existían.**
+
+Los **27 segmentos continuos** explican aproximadamente **−$9,63 M (73%)**. **23 de esos 27 tenían margen neto positivo en el 1S** y 26 perdieron al menos 10 puntos porcentuales de margen neto entre semestres. El caso de mayor impacto es TCL Monitor TV 19 Online: su margen neto pasó de **+6,69% a −13,86%**.
+
+##### Detalle desplegable — Ranking completo de los 31 segmentos críticos
+
+<details>
+<summary>Ver los 31 segmentos, ordenados por pérdida</summary>
+
+| # | Cuadrante | Categoría | Producto | Canal | Estado | Ventas 2S | Margen Neto 1S → 2S | Ganancia Neta 2S | % acumulado |
+| ---: | :---: | :--- | :--- | :--- | :--- | ---: | :---: | ---: | ---: |
+| 1 | C1 | TV y Video | TCL Monitor TV 19 | Online | Continuo | $19,44 M | 6,69% → −13,86% | −$2,70 M | 20,37% |
+| 2 | C1 | Audio | Edifier Auriculares 32 | Online | Nuevo en 2S | $18,34 M | — → −14,44% | −$2,65 M | 40,38% |
+| 3 | C1 | Accesorios | Anker Hub USB 36 | Online | Continuo | $6,59 M | −1,32% → −17,42% | −$1,15 M | 49,05% |
+| 4 | C1 | Hogar | Liliana Ventilador 47 | Online | Continuo | $6,45 M | 0,92% → −17,77% | −$1,15 M | 57,71% |
+| 5 | C1 | TV y Video | TCL Monitor TV 19 | Físico | Continuo | $7,02 M | 7,76% → −13,22% | −$0,93 M | 64,72% |
+| 6 | C1 | Audio | Edifier Auriculares 29 | Online | Continuo | $8,44 M | 7,19% → −10,36% | −$0,87 M | 71,33% |
+| 7 | C2 | Accesorios | Anker Mousepad 34 | Online | Continuo | $3,64 M | 4,91% → −18,34% | −$0,67 M | 76,37% |
+| 8 | C1 | Audio | JBL Parlante Bluetooth 27 | Online | Continuo | $3,26 M | 4,34% → −15,25% | −$0,50 M | 80,13% |
+| 9 | C1 | Computación | Dell Teclado 3 | Online | Nuevo en 2S | $1,75 M | — → −25,09% | −$0,44 M | 83,44% |
+| 10 | C1 | Audio | Edifier Auriculares 32 | Físico | Nuevo en 2S | $4,24 M | — → −9,31% | −$0,39 M | 86,42% |
+| 11 | C1 | TV y Video | Samsung Smart TV 20 | Online | Continuo | $7,82 M | 12,32% → −4,53% | −$0,35 M | 89,10% |
+| 12 | C2 | Accesorios | TP-Link Memoria USB 35 | Online | Continuo | $3,60 M | 14,48% → −5,20% | −$0,19 M | 90,51% |
+| 13 | C1 | Accesorios | Anker Hub USB 36 | Físico | Continuo | $1,80 M | 4,26% → −9,66% | −$0,17 M | 91,82% |
+| 14 | C1 | TV y Video | Samsung Smart TV 20 | Físico | Continuo | $3,89 M | 12,48% → −3,45% | −$0,13 M | 92,84% |
+| 15 | C2 | Hogar | Philips Ventilador 45 | Online | Continuo | $5,75 M | 13,42% → −2,18% | −$0,13 M | 93,78% |
+| 16 | C1 | Computación | Dell Teclado 3 | Físico | Nuevo en 2S | $0,53 M | — → −23,01% | −$0,12 M | 94,70% |
+| 17 | C1 | Telefonía | Motorola Smartphone 11 | Online | Continuo | $1,25 M | 4,10% → −8,42% | −$0,11 M | 95,49% |
+| 18 | C1 | Hogar | Liliana Ventilador 47 | Físico | Continuo | $1,30 M | 4,90% → −7,89% | −$0,10 M | 96,27% |
+| 19 | C1 | Computación | Lenovo Mouse 8 | Online | Continuo | $0,67 M | −1,67% → −14,01% | −$0,09 M | 96,98% |
+| 20 | C2 | Accesorios | TP-Link Hub USB 37 | Online | Continuo | $1,41 M | 7,86% → −6,21% | −$0,09 M | 97,64% |
+| 21 | C1 | Telefonía | Motorola Smartphone 11 | Físico | Continuo | $1,30 M | 4,15% → −6,33% | −$0,08 M | 98,26% |
+| 22 | C2 | Computación | ASUS Mouse 4 | Online | Continuo | $2,27 M | 15,29% → −1,94% | −$0,04 M | 98,59% |
+| 23 | C2 | TV y Video | Samsung Monitor TV 23 | Online | Continuo | $9,29 M | 16,11% → −0,45% | −$0,04 M | 98,91% |
+| 24 | C1 | Audio | JBL Parlante Bluetooth 27 | Físico | Continuo | $1,11 M | 7,52% → −3,34% | −$0,04 M | 99,19% |
+| 25 | C2 | Accesorios | Logitech Funda 40 | Online | Continuo | $2,49 M | 11,12% → −1,41% | −$0,04 M | 99,45% |
+| 26 | C1 | Audio | Edifier Auriculares 29 | Físico | Continuo | $2,33 M | 12,14% → −0,90% | −$0,02 M | 99,61% |
+| 27 | C1 | Hogar | Liliana Cafetera 50 | Online | Continuo | $0,05 M | −3,41% → −33,11% | −$0,02 M | 99,74% |
+| 28 | C1 | Accesorios | TP-Link Hub USB 39 | Online | Continuo | $0,13 M | 1,37% → −8,99% | −$0,01 M | 99,83% |
+| 29 | C1 | Computación | Lenovo Mouse 8 | Físico | Continuo | $0,22 M | −2,77% → −3,54% | −$0,01 M | 99,89% |
+| 30 | C2 | Hogar | Atma Aspiradora 44 | Online | Continuo | $2,47 M | 15,91% → −0,30% | −$0,01 M | 99,95% |
+| 31 | C1 | Accesorios | TP-Link Hub USB 37 | Físico | Continuo | $0,44 M | 10,69% → −1,61% | −$0,01 M | 100,00% |
+
+</details>
+
+<br>
+
+#### 🔸 Profundización complementaria — ¿Qué papel juega el flete?
+
+Este análisis amplía Q6.A: compara el peso del flete entre semestres y muestra en qué categorías Online tiene mayor incidencia. No reemplaza la clasificación por producto × canal; ayuda a explicar uno de los factores que agrava las pérdidas.
+
+- El peso del flete sobre las ventas de la empresa pasó de **1,46% a 3,98% (+2,52 pp)**. En pesos, el costo logístico pasó de **$8,06 M a $15,04 M (+87%)**, mientras las ventas totales cayeron 31,5%.
+- Todo el flete corresponde a Online: su peso sobre las ventas del canal pasó de **1,85% a 5,01%**. En el deterioro de **14,59 pp** del margen neto de la empresa, el flete explica **2,52 pp (17%)**; la caída del margen bruto explica los **12,07 pp restantes**, analizados en Q5.
+- El aumento del peso del flete aparece en las seis categorías Online. Es más alto en **Accesorios (10,32%)** y **Hogar (8,90%)**, dos categorías de ticket promedio bajo. En Accesorios Online, el margen bruto de **4,92%** no alcanza para cubrir un flete equivalente al **10,32%** de las ventas; termina con margen neto de **−5,40%** y Ganancia Neta de **−$1,38 M**.
+- Las devoluciones aumentaron de **4,71% a 8,00%** de las unidades. El flete estimado de unidades devueltas suma **$1,30 M (8,63% del flete del 2S)**. Sin ese componente, el peso del flete sería **3,64% en lugar de 3,98%**: las devoluciones explican como máximo **0,34 pp de los 2,52 pp** de aumento.
+
+##### Peso del flete en Online por categoría
+
+| Categoría | Peso del flete 1S → 2S | Margen Bruto 1S → 2S | Margen Neto 1S → 2S | Ganancia Neta 2S |
+| :--- | :---: | :---: | :---: | ---: |
+| Accesorios | 6,30% → **10,32%** | 16,82% → 4,92% | 10,53% → **−5,40%** | **−$1,38 M** |
+| Hogar | 4,59% → **8,90%** | 20,56% → 11,67% | 15,97% → 2,77% | +$1,34 M |
+| Computación | 2,33% → 5,60% | 25,25% → 14,05% | 22,92% → 8,45% | +$3,06 M |
+| Audio | 2,57% → 5,02% | 21,68% → 6,77% | 19,11% → 1,75% | +$1,57 M |
+| Telefonía | 0,95% → 2,45% | 14,03% → 9,92% | 13,09% → 7,48% | +$0,69 M |
+| TV y Video | 0,80% → 1,47% | 15,60% → 0,51% | 14,79% → **−0,97%** | **−$0,88 M** |
+| **Total Online** | **1,85% → 5,01%** | **18,28% → 6,47%** | **16,43% → 1,46%** | **+$4,39 M** |
+
+> *El flete de cada pedido se distribuye entre sus productos en proporción al valor neto de descuentos y no se reduce por devoluciones. El flete asociado a unidades devueltas es una estimación: supone que el costo de envío de cada línea se reparte de manera uniforme entre sus unidades.*
+
+<br>
+
+#### 🔹 Notas metodológicas y límites de lectura
+
+1. **Períodos y universo.** 1S = enero–junio de 2026; 2S = julio–diciembre de 2026. Se consideran pedidos entregados (`order_status = 'delivered'`) y no cancelados, con ventas y costos netos de devoluciones según `final_net_sales` y `final_item_cogs`.
+2. **Unidad de análisis.** Cada segmento es una combinación producto × canal. Un mismo producto puede clasificarse en cuadrantes distintos según el canal; por eso los segmentos no equivalen a productos distintos.
+3. **Clasificación.** Se realiza con los importes del 2S sin redondear. Los segmentos con ventas netas absolutas iguales o inferiores a medio centavo no se clasifican. C3 y C4 dependen de los umbrales de 0% y 10%; un segmento C3 cercano a 0% puede pasar a pérdida ante un deterioro pequeño.
+4. **Flete.** El costo logístico se asigna a las líneas del pedido en proporción al valor neto de descuentos. No se reduce por devoluciones, porque el envío se pagó igual. El canal Físico no tiene flete en el dataset.
+5. **Alcance de Ganancia Neta.** En Q6 equivale a Ganancia Bruta menos costo logístico asignado. No descuenta otros gastos operativos, comerciales, financieros ni administrativos.
+6. **Atribución del deterioro.** Q6 identifica dónde se materializa la pérdida; no separa por sí sola el efecto de precio y costo. Esa explicación corresponde a Q5.
+7. **Cartera observada.** Solo aparecen segmentos con ventas netas materiales en el 2S. Los productos o segmentos sin ventas en ese semestre no forman parte de esta foto.
+8. **Estado del segmento.** «Continuo» significa que el mismo producto × canal tuvo ventas materiales en el 1S. «Nuevo en 2S» significa que esa combinación no tuvo ventas en el 1S; no implica necesariamente que el producto completo sea nuevo en el catálogo.
+
+<br>
+
+#### 🔹 Puente analítico → Conclusiones generales
+
+Q4 mostró la caída del margen neto; Q5 explicó el deterioro de la Ganancia Bruta; Q6 localizó el problema en la cartera. **31 segmentos pierden $13,23 M, las pérdidas se concentran en determinadas categorías y seis segmentos explican el 71,3% del total.** El margen bruto negativo es la principal vía de pérdida y el flete agrava especialmente el resultado de Online. Las Conclusiones Generales reúnen estos hallazgos con los de la rama comercial y los traducen en recomendaciones.
+
+<br>
+
+</details>
+
+
 #### ├─ 🔹 Q6 — Foto del 2S 2026: ¿Qué parte de la cartera pierde plata hoy?
 
 <details>
