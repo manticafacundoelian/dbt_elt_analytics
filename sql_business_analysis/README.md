@@ -1130,19 +1130,6 @@ La lectura principal es que **el deterioro está concentrado en determinados seg
 
 <br>
 
-##### Criterio de clasificación
-
-La unidad de análisis es el **segmento producto × canal**. Se clasifica cada segmento con sus resultados del 2S, antes de agregarlo por canal o categoría:
-
-| Cuadrante | Condición | Interpretación |
-| :--- | :--- | :--- |
-| 🔴 **C1: Destructor Bruto** | Ganancia Bruta < 0 | Vende por debajo del costo, antes de descontar el flete. |
-| 🟠 **C2: Fuga Logística** | Ganancia Bruta ≥ 0 y Ganancia Neta < 0 | Tiene margen bruto positivo, pero el flete lo consume. |
-| 🟡 **C3: Margen Neto Bajo** | Margen neto ≥ 0% y ≤ 10% | No pierde dinero después del flete, pero tiene poco margen. |
-| 🟢 **C4: Cartera Sostenible** | Margen neto > 10% | Conserva un margen neto superior al 10%. |
-
-> *Ganancia Bruta = Ventas Netas Finales − Costo de Ventas. Ganancia Neta = Ganancia Bruta − costo logístico asignado. En esta investigación, «Ganancia Neta» descuenta el flete, pero no otros gastos operativos de la empresa.*
-
 ---
 
 #### 🔹 Q6.A — ¿Qué parte de la cartera pierde plata y por qué vía? Cuadrantes de salud del 2S: total empresa y por canal
