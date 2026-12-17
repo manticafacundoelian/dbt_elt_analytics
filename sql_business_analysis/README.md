@@ -85,7 +85,7 @@ La investigación busca responder **seis preguntas principales de diagnóstico**
 
 <br>
 
-#### 🔹 Síntesis ejecutiva
+#### 🔹 Síntesis Ejecutiva
 
 En 2026, el negocio registró una fuerte contracción de las ventas y del ticket comercial, a pesar de que aumentó la cantidad de pedidos. El incremento de las devoluciones profundizó la caída de las ventas finales. En paralelo, la rentabilidad se deterioró aún más que la facturación: cayeron tanto la Ganancia Bruta como la Ganancia Neta y se redujeron sus respectivos márgenes. 
 
@@ -95,7 +95,7 @@ En 2026, el negocio registró una fuerte contracción de las ventas y del ticket
 
 <br>
 
-#### 🔹 Resultados
+#### 🔹 Resultados Q1
 
 | Métrica                  |       2025 |       2026 | Variación YoY |
 | :----------------------- | ---------: | ---------: | ------------: |
@@ -114,7 +114,9 @@ En 2026, el negocio registró una fuerte contracción de las ventas y del ticket
 
 > *Nota: El Ticket Comercial se calcula sobre las Ventas Netas, antes de devoluciones, para analizar el comportamiento comercial de los pedidos independientemente de las devoluciones posteriores.*
 
-#### 🔹 Hallazgos
+<br>
+
+#### 🔹 Hallazgos Q1
 
 #### Diagnóstico Comercial
 
@@ -135,6 +137,8 @@ En 2026, la Ganancia Bruta cayó un **59,75%**, frente a una disminución del **
 La caída se profundizó al considerar el resultado final: la Ganancia Neta disminuyó un **65,58%** y el Margen Neto pasó del **18,71% al 10,96% (−7,75 pp)**. Estos resultados justifican investigar tanto los factores que erosionaron la ganancia bruta como su impacto en la rentabilidad final.
 
 <br>
+
+---
 
 #### 🔹 Puente analítico → Ramas Comercial y de Rentabilidad
 
