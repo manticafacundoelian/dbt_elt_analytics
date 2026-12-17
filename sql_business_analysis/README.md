@@ -1117,7 +1117,7 @@ Entre los 44 productos continuos con LFL, el aumento del costo unitario va de **
 
 <br>
 
-#### 🔹 Síntesis
+#### 🔹 Síntesis Ejecutiva
 
 Q4 mostró cómo se compone el resultado y Q5 qué explica la caída de la Ganancia Bruta: costos que subieron sin que el precio neto los acompañara, más la mezcla de productos. **Q6 es la foto del 2S de 2026**: localiza dónde está la pérdida y suma el flete que Q5 no mira. El margen neto cae 14,59 pp entre semestres: **12,07 pp por margen bruto (Q5) y 2,52 pp por flete (Q6)**. Q6 no explica *por qué* cayó el margen (eso es Q5): responde **¿dónde está hoy la pérdida y qué papel juega el flete?**, yendo de lo general a lo particular: cuadrantes → categorías → productos. El 1S se usa solo como punto de comparación.
 
@@ -1128,7 +1128,7 @@ Q4 mostró cómo se compone el resultado y Q5 qué explica la caída de la Ganan
 
 **Conclusión:** la pérdida del 2S está en el 36% de los segmentos, se concentra en pocos productos y en Online, y combina vender por debajo del costo con un flete que agrava el resultado. Lo que más distingue a los segmentos críticos del resto es el margen bruto; el flete suma, pero también lo paga el resto de la cartera. Es la foto de un semestre: muestra dónde está la pérdida hoy, no si seguirá, ni separa precio de costo.
 
-> *Todo es 2026, pedidos entregados y neto de devoluciones; 1S = enero–junio y 2S = julio–diciembre. Se clasifica con el resultado del 2S. Ganancia Neta = Ganancia Bruta − flete. La unidad de análisis es el segmento producto × canal.*
+<br>
 
 <details>
 <summary>Notas de lectura y controles</summary>
@@ -1142,7 +1142,7 @@ Q4 mostró cómo se compone el resultado y Q5 qué explica la caída de la Ganan
 6. **Controles.** El Total Empresa de Q6.A y Q6.D coincide con Q4.B (costo de ventas 93,72%, margen bruto 6,28%, flete 3,98%, margen neto 2,30%) y la Ganancia Bruta total ($23,71 M) es la misma que usa Q5 como punto de llegada. Los 31 segmentos de Q6.C suman −$13,23 M, igual que el subtotal de críticos de Q6.A, y el % acumulado termina en 100%.
 7. **Devoluciones.** El flete de una unidad devuelta se paga igual y queda cargado, mientras que sus ventas y su costo salen. Para ver si eso distorsiona los cuadrantes, Q6 calcula el flete de las unidades devueltas repartiendo el de cada línea parejo entre sus unidades (flete devuelto = flete × unidades devueltas ÷ unidades vendidas). No incluye el envío de vuelta, que el modelo no registra. La tasa de devolución que se cita en Q6.D es la de esa consulta (unidades devueltas ÷ unidades vendidas de todos los segmentos).
 
-</details>
+<br>
 
 **Criterio de los cuadrantes**, aplicado a cada segmento producto × canal con los montos del 2S sin redondear:
 
@@ -1156,13 +1156,20 @@ Q4 mostró cómo se compone el resultado y Q5 qué explica la caída de la Ganan
 Un segmento **crítico** es el que pierde plata en el 2S (C1 + C2).
 
 <br>
-#### 🔸 Q6.A — ¿Qué parte de la cartera pierde plata y cómo se compone la pérdida? Cuadrantes de salud del 2S
 
-[Ver Consulta SQL →](./sql_business_analysis/q6a_cuadrantes_salud_2s.sql) <br>
+</details>
 
-#### 🔹 Resultados
+---
 
-**Total empresa**
+#### 🔹 Q6.A — ¿Qué parte de la cartera pierde plata y cómo se compone la pérdida? Cuadrantes de salud del 2S
+
+<br>
+
+[Ver Consulta SQL →](./sql_business_analysis/q6a_cuadrantes_salud_2s.sql) 
+
+<br>
+
+**Total Empresa**
 
 | Cuadrante de Salud | Segmentos | Ventas Netas Finales | Costo de Ventas | Ganancia Bruta | Costo Logístico | Ganancia Neta | Margen Bruto % | Margen Neto % | Peso del flete | % Facturación | % del Flete |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -1176,7 +1183,9 @@ Un segmento **crítico** es el que pierde plata en el 2S (C1 + C2).
 
 > *Los subtotales y los porcentajes salen directo de la consulta. Los productos distintos no se suman entre cuadrantes: C1 reúne 13 productos y C2 8, y uno de ellos (TP-Link Hub USB 37) está en los dos. Q5.D.6 cuenta 12 productos con Ganancia Bruta negativa y no 13 porque mide el producto con sus canales sumados: TP-Link Hub USB 37 pierde en Físico (−$7.090 de Ganancia Bruta) pero gana en Online (+$8.238) y queda positivo en total (+$1.147). Por la misma razón la Ganancia Bruta de C1 (−$8,09 M) y la de esos 12 productos (−$8,08 M) difieren en $0,01 M.*
 
-**Por canal**
+<br>
+
+**Por Canal**
 
 | Canal | Cuadrante | Segmentos | % de las ventas del canal | Margen Bruto | Peso del flete | Margen Neto | Ganancia Neta |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -1192,6 +1201,8 @@ Un segmento **crítico** es el que pierde plata en el 2S (C1 + C2).
 
 > *Son los mismos 86 segmentos, separados por canal: 46 Online y 40 Físico. Físico no tiene flete, por eso su margen bruto y su margen neto coinciden y no hay C2. Las ventas del canal Online son $300,06 M (79,5% de la empresa) y las de Físico $77,58 M.*
 
+<br>
+
 **Online: críticos contra el resto**
 
 | Grupo (Online) | Segmentos | Ventas Netas 2S | Margen Bruto | Peso del flete | Margen Neto | Ganancia Neta |
@@ -1203,7 +1214,9 @@ Un segmento **crítico** es el que pierde plata en el 2S (C1 + C2).
 
 > *Las filas de críticos, resto y total son las de "Subtotal críticos (C1 + C2)", "Subtotal resto (C3 + C4)" y "Total Online" del ámbito Online de la consulta. La fila de diferencia es la resta de esas columnas. Margen neto = margen bruto − peso del flete.*
 
-#### 🔹 Hallazgos
+<br>
+
+#### 🔹 Hallazgos Q6.A
 
 **1. 31 de 86 segmentos pierden plata, y pierden más de lo que gana toda la empresa**
 
@@ -1238,13 +1251,17 @@ El margen bruto de C1 es casi igual en los dos canales (**−8,20% en Online y �
 
 <br>
 
-#### 🔸 Q6.B — ¿En qué categorías se concentra la pérdida?
+---
+
+#### 🔹 Q6.B — ¿En qué categorías se concentra la pérdida?
+
+<br>
 
 [Ver Consulta SQL →](./sql_business_analysis/q6b_rentabilidad_categoria.sql)
 
-La clasificación sigue siendo por segmento producto × canal. Acá se agrupan esos segmentos por categoría para ver cuánto aporta cada una a la pérdida crítica y cuánto compensa el resto de su cartera.
+<br>
 
-#### 🔹 Resultados
+La clasificación sigue siendo por segmento producto × canal. Acá se agrupan esos segmentos por categoría para ver cuánto aporta cada una a la pérdida crítica y cuánto compensa el resto de su cartera.
 
 | Categoría | Críticos / segmentos | % ventas empresa | Ganancia Neta categoría | Ganancia Neta críticos | % pérdida crítica | Pérdida crítica ÷ ventas | Ganancia Neta resto |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -1257,6 +1274,8 @@ La clasificación sigue siendo por segmento producto × canal. Acá se agrupan e
 | **Total empresa** | **31 / 86** | **100,00%** | **+$8,67 M** | **−$13,23 M** | **100,00%** | **−3,50%** | **+$21,91 M** |
 
 > *Ganancia Neta categoría = todos sus segmentos (críticos + resto). % pérdida crítica = Ganancia Neta de los críticos de la categoría ÷ −$13,23 M. Pérdida crítica ÷ ventas = Ganancia Neta de los críticos ÷ ventas netas de la categoría: mide cuánto pesa la pérdida en relación con lo que vende la categoría, no su monto.*
+
+<br>
 
 <details>
 <summary>Ver las 12 combinaciones de categoría y canal</summary>
@@ -1279,7 +1298,9 @@ La clasificación sigue siendo por segmento producto × canal. Acá se agrupan e
 
 </details>
 
-#### 🔹 Hallazgos
+<br>
+
+#### 🔹 Hallazgos Q6.B
 
 **1. Audio y TV y Video concentran el 65% de la pérdida crítica, pero solo una de ellas termina en pérdida**
 
@@ -1299,12 +1320,16 @@ En TV y Video, los críticos pierden **−$4,15 M** y el resto recupera **+$2,95
 
 <br>
 
-#### 🔸 Q6.C — ¿Qué segmentos explican la pérdida? Productos críticos (C1 y C2) del 2S, con su 1S al lado
+---
+
+#### 🔹 Q6.C — ¿Qué segmentos explican la pérdida? Productos críticos (C1 y C2) del 2S, con su 1S al lado
+
+<br>
 
 [Ver Consulta SQL →](./sql_business_analysis/q6c_segmentos_criticos_2s.sql) <br>
-[Ver Consulta SQL (por canal y estado) →](./sql_business_analysis/q6c_criticos_canal_estado.sql) <br>
+[Ver Consulta SQL (por canal y estado) →](./sql_business_analysis/q6c_criticos_canal_estado.sql) 
 
-#### 🔹 Resultados
+<br>
 
 | # | Cuadrante | Producto | Canal | Estado | Ventas Netas 2S | Margen Bruto 1S → 2S | Margen Neto 1S → 2S | Ganancia Neta 2S | % acumulado |
 | ---: | :---: | :--- | :--- | :--- | ---: | :---: | :---: | ---: | ---: |
@@ -1320,6 +1345,8 @@ En TV y Video, los críticos pierden **−$4,15 M** y el resto recupera **+$2,95
 | 10 | 🔴 C1 | **Edifier Auriculares 32** | Físico | Nuevo en 2S | $4,24 M | — → −9,31% | — → −9,31% | **−$0,39 M** | 86,4% |
 
 > *Se muestran los 10 mayores de los 31 segmentos críticos, ordenados por Ganancia Neta del 2S; el % acumulado es sobre los −$13,23 M del total. Los otros 21 pierden hasta $0,35 M cada uno y suman el 13,6% restante. "Nuevo en 2S" = el segmento no tuvo ventas en el 1S, por eso no tiene margen del 1S.*
+
+<br>
 
 <details>
 <summary>Ver los 31 segmentos críticos</summary>
@@ -1361,6 +1388,8 @@ En TV y Video, los críticos pierden **−$4,15 M** y el resto recupera **+$2,95
 
 </details>
 
+<br>
+
 **Los 31 segmentos críticos por canal y estado**
 
 | Canal | Estado | Segmentos | Ventas Netas 2S | Ganancia Neta 2S | % de la pérdida | Con margen neto positivo en el 1S | Perdieron 10 pp o más de margen neto |
@@ -1373,7 +1402,9 @@ En TV y Video, los críticos pierden **−$4,15 M** y el resto recupera **+$2,95
 
 > *Las dos últimas columnas se calculan solo sobre los segmentos continuos (27), porque los de "Nuevo en 2S" no tienen 1S contra el cual comparar.*
 
-#### 🔹 Hallazgos
+<br>
+
+#### 🔹 Hallazgos Q6.C
 
 **1. Seis segmentos explican el 71% de la pérdida, y casi todos son Online**
 
@@ -1386,6 +1417,8 @@ En TV y Video, los críticos pierden **−$4,15 M** y el resto recupera **+$2,95
 **3. Los 27 segmentos que ya se vendían explican el 73%, y 23 de ellos ganaban plata en el 1S**
 
 Pierden **−$9,63 M**. **23 de los 27 tenían margen neto positivo en el 1S** y **26 de los 27 perdieron 10 pp o más** de margen neto entre semestres. El caso más grande, **TCL Monitor TV 19 Online**, pasó de un margen bruto de **7,34% a −12,67%** y de un margen neto de **6,69% a −13,86%**. Los 19 segmentos de C1 que ya se vendían partían de márgenes brutos de entre **−2,77% y 13,87%**, todos por debajo del 18,35% de la empresa en el 1S: eran de margen fino y quedaron por debajo del costo en el 2S. Q6 no separa si fue por precio o por costo (ver límites).
+
+<br>
 
 <details>
 <summary>Control: ¿las devoluciones explican C2?</summary>
@@ -1412,13 +1445,17 @@ Para descartar que algunos productos estén en C2 por el flete de lo devuelto, s
 
 <br>
 
-#### 🔸 Q6.D — Profundización complementaria: ¿qué papel juega el flete? Categoría y canal, 1S vs 2S
+---
 
-[Ver Consulta SQL →](./sql_business_analysis/q6d_flete_categoria_canal.sql) <br>
+#### 🔹 Q6.D — Profundización complementaria: ¿qué papel juega el flete? Categoría y canal, 1S vs 2S
+
+<br>
+
+[Ver Consulta SQL →](./sql_business_analysis/q6d_flete_categoria_canal.sql) 
+
+<br>
 
 Q6.A a Q6.C localizan la pérdida del 2S. Esta sección mide cuánto del deterioro del margen neto es flete y dónde pesa más, comparando el 2S con el 1S.
-
-#### 🔹 Resultados
 
 | Categoría | Canal | Ventas Netas 2S | Var. ventas vs 1S | Costo Logístico 2S | Peso del flete 1S → 2S | Tasa de devolución 1S → 2S | Margen Bruto 1S → 2S | Margen Neto 1S → 2S | Ganancia Neta 2S |
 | :--- | :--- | ---: | ---: | ---: | :---: | :---: | :---: | :---: | ---: |
@@ -1440,7 +1477,9 @@ Q6.A a Q6.C localizan la pérdida del 2S. Esta sección mide cuánto del deterio
 
 > *Peso del flete = costo logístico ÷ Ventas Netas Finales del grupo. El 1S incluye a todos los productos que vendieron en ese semestre, por eso la fila total coincide con Q4.B en las dos columnas. En negrita, las tres combinaciones con Ganancia Neta negativa. La tasa de devolución es sobre las unidades vendidas antes de devoluciones.*
 
-#### 🔹 Hallazgos
+<br>
+
+#### 🔹 Hallazgos Q6.D
 
 **1. El flete casi se duplicó en pesos y pasó de 1,46% a 3,98% de las ventas**
 
