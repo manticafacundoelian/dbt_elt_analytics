@@ -1511,6 +1511,8 @@ La tasa de devolución pasó de **4,71% a 8,00% de las unidades** (Online de 4,9
 
 <br>
 
+---
+
 **Límites de la lectura**
 
 - **Es la foto de un semestre.** Muestra dónde está la pérdida hoy, no si seguirá así. Varios segmentos de la lista mueven una o dos unidades (Liliana Cafetera 50 Online, TP-Link Hub USB 39 Online, Lenovo Mouse 8 Físico): lo que pesa es el comienzo de la tabla, no la cola.
@@ -1521,6 +1523,8 @@ La tasa de devolución pasó de **4,71% a 8,00% de las unidades** (Online de 4,9
 - **Solo ve lo que se vende hoy.** Los segmentos sin ventas en el 2S no aparecen: ya dejaron la cartera.
 
 <br>
+
+---
 
 #### 🔹 Puente analítico → Conclusiones Generales
 
