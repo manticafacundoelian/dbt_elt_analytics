@@ -6,31 +6,30 @@ Esta investigación forma parte de un proyecto analítico End-to-End que se pued
 
 ### TL;DR
 
-En 2026 las Ventas Netas Finales cayeron 41,2% y la Ganancia Neta 65,6% ($295,7 M → $101,8 M). Pero el año promedia dos semestres muy distintos: el margen neto fue de 16,89% en el 1S y de 2,30% en el 2S.
+En 2026 las Ventas Netas Finales cayeron 41,2% y la Ganancia Neta 65,6% ($295,7 M → $101,8 M). El año promedia dos semestres muy distintos: el margen neto fue de 16,89% en el 1S y de 2,30% en el 2S. **Son dos problemas que se suman: se vendió menos (todo el año) y se ganó menos por cada peso vendido (sobre todo en el 2S).**
 
-* **Ventas (Q2–Q3):** se vendió menos y con un ticket más bajo, por volumen y mezcla, no por precios. TV y Video explica cerca del 68% de la caída.
-* **Rentabilidad (Q4–Q5):** del 1S al 2S la Ganancia Bruta cayó $77,44 M, sobre todo por el costo (56,0%): el costo unitario subió en los 78 segmentos continuos (mediana +13,9%) y el precio casi no se movió (+0,2%).
-* **Hoy (Q6):** 31 de los 86 segmentos pierden −$13,23 M en el 2S, contra +$8,67 M de toda la empresa. 23 venden por debajo de su costo y 8 pierden por el flete. Cinco productos concentran el 76,6% de la pérdida.
-* **Qué hacer:** corregir esos cinco productos, poner un piso de margen a los lanzamientos, trasladar el costo al precio, rediseñar el envío Online de ticket bajo y seguir la cartera por cuadrantes.
+* **Ventas (Q2–Q3):** la caída de $634,8 M viene del volumen y de la mezcla de productos, no de los precios (precio de lista y descuentos dejan un saldo de +$11,0 M). TV y Video explica el 68,4%. El ticket cayó 41,4% (unidades por pedido −23,7%, valor por unidad −23,2%). La base de clientes creció (62 → 99) y la retención fue de 98,4%, pero cada cliente compró con menos frecuencia (−34,7% de pedidos por cliente).
+* **Rentabilidad (Q4–Q5):** del 1S al 2S la Ganancia Bruta cayó $77,44 M (margen bruto de 18,35% a 6,28%) con las unidades continuas estables (−0,4%). Costo (−$43,35 M, 56,0%), mezcla de productos (−$26,40 M, 34,1%) y descuentos (−$18,20 M, 23,5%) pesan más que la caída total; el precio de lista (+$18,92 M) compensó el 24,4%. El costo unitario subió en los 78 segmentos continuos (+15,5% ponderado, mediana +13,9%) y el precio neto, +0,2%.
+* **Hoy (Q6):** en el 2S, 31 de los 86 segmentos producto × canal pierden plata: −$13,23 M, contra +$8,67 M de toda la empresa. Esa pérdida combina margen bruto negativo (48%) y flete (52%). Cinco productos concentran el 76,6% y Online el 84,8%. El flete pasó de 1,46% a 3,98% de las ventas y explica 2,52 de los 14,59 pp que cayó el margen neto; el resto (12,07 pp) es margen bruto.
+* **Qué hacer:** corregir los cinco productos, poner un piso de margen a los lanzamientos, trasladar el costo al precio ordenando los descuentos, rediseñar el envío Online de ticket bajo, recuperar frecuencia y tamaño de pedido en los clientes actuales, y seguir la cartera por cuadrantes.
 
-
-[Ver Conclusiones Generales →](#-conclusiones-generales) 
+[Ver Conclusiones Generales →](#-conclusiones-generales)
 
 ---
 
 ## 📌 Introducción
 
-Esta investigación analiza la evolución comercial y económica de un retail de tecnología entre **2024 y 2026**, con el objetivo de identificar los principales factores asociados al deterioro observado en **ventas, comportamiento comercial y rentabilidad**.
+Esta investigación analiza la evolución comercial y económica de un retail de tecnología entre **2025 y 2026**, con el objetivo de identificar los principales factores asociados al deterioro observado en **ventas, comportamiento comercial y rentabilidad**. Los datos de 2024 se usan solo como historial de clientes (fecha de alta y retención de 2025).
 
-El análisis parte de un **diagnóstico macro** y avanza progresivamente desde la variación agregada de las ventas hacia sus principales determinantes comerciales y económicos.
+El análisis parte de un **diagnóstico macro** (Q1) y avanza de lo general a lo particular: desde la variación agregada hacia sus determinantes comerciales y económicos, y de ahí a las categorías, los productos y los canales donde se concentran.
 
-A partir de este diagnóstico, la investigación se estructura en dos grandes ramas:
+Desde ese diagnóstico, la investigación se abre en dos ramas:
 
-* **Rama comercial:** analiza la evolución de las Ventas Netas desde una perspectiva financiera y comercial, descomponiendo monetariamente su variación y profundizando en el comportamiento del **Ticket Comercial, el UPT y el ASP**.
+* **Rama comercial (Q2–Q3, 2025 vs. 2026):** descompone monetariamente la variación de las Ventas Netas con un puente (volumen, mezcla, precio, descuentos y combinaciones nuevas) y profundiza en el **Ticket Comercial, el UPT y el ASP**, la estructura del pedido y el comportamiento de los clientes.
 
-* **Rama de rentabilidad:** analiza el deterioro económico del negocio a través de la **estructura del P&L**, la evolución de los costos y la descomposición de la variación de la **Ganancia Bruta mediante un puente PVM ampliado (Price–Volume–Mix-Costo-Cambios en el Portfolio)**, complementando el análisis con la rentabilidad por categoría y SKU.
+* **Rama de rentabilidad (Q4–Q6, 1S vs. 2S de 2026):** analiza la **estructura del P&L**, descompone la caída de la **Ganancia Bruta con un puente PVM ampliado (Price–Volume–Mix–Costo–Cambios en el Portfolio)** validado con una comparación Like-for-Like, y termina con una **foto del 2S**: qué segmentos pierden plata, en qué categorías y productos están y qué papel juega el flete.
 
-El objetivo no es únicamente cuantificar la caída observada, sino **reconstruir sus principales mecanismos**, desde la evolución de las ventas y el comportamiento de los clientes hasta su impacto final sobre la rentabilidad.
+El objetivo no es solo cuantificar la caída, sino **reconstruir sus mecanismos**: desde las ventas y el comportamiento de los clientes hasta su impacto sobre la rentabilidad, y cerrar con **conclusiones y recomendaciones** que se pueden rastrear hasta una consulta. Cada puente cierra con residuo 0,00 y las cifras describen **qué pasó y dónde**; no prueban por qué los costos o los descuentos subieron.
 
 ---
 
@@ -48,17 +47,17 @@ flowchart TD
 
     %% Rama Comercial: Q2 y Q3 son lentes paralelos, no secuenciales
 
-    C --> C1["Q2 — PUENTE FINANCIERO DE VENTAS NETAS<br/><br/>¿Qué efectos explican monetariamente su variación?<br/><b>Δ Ventas Netas:</b> −$634,8 M<br/><br/><b>Drivers:</b> Volumen ↓ + Mix de Productos ↓<br/><b>Compensan:</b> Combinaciones nuevas<br/><b>Precio y Descuentos:</b> casi se compensan<br/><b>Foco:</b> TV y Video, principalmente Online<br/><b>Excepciones:</b> Audio Online y Hogar Online"]
+    C --> C1["Q2 — PUENTE FINANCIERO DE VENTAS NETAS<br/><br/>¿Qué efectos explican monetariamente su variación?<br/><b>Δ Ventas Netas:</b> −$634,8 M<br/><br/><b>Drivers:</b> Volumen ↓ + Mix de Productos ↓<br/><b>Compensan en parte:</b> Combinaciones nuevas<br/><b>Precio y Descuentos:</b> saldo +$11,0 M<br/><b>Foco:</b> TV y Video (68,4%), principalmente Online<br/><b>Excepciones:</b> Audio Online y Hogar Online"]
 
-    C --> C2["Q3 — DESCOMPOSICIÓN DEL TICKET Y ENFOQUE OMNICANAL<br/><br/>¿Por qué cae la facturación por pedido?<br/><b>Ticket Comercial:</b> ↓ 41,37%<br/><b>UPT:</b> ↓ 23,67%<br/><b>ASP Neto:</b> ↓ 23,18%<br/><br/>Patrón consistente en ambos canales"]
+    C --> C2["Q3 — TICKET, PEDIDO Y CLIENTES<br/><br/>¿Por qué cae la facturación por pedido?<br/><b>Ticket Comercial:</b> ↓ 41,37%<br/><b>UPT:</b> ↓ 23,68% · <b>ASP Neto:</b> ↓ 23,18%<br/><b>Clientes:</b> 62 → 99 · retención 98,39%<br/><b>Pedidos por cliente:</b> ↓ 34,68%<br/><br/>Patrón en ambos canales; Físico cae más en frecuencia"]
 
     %% Rama de Rentabilidad: Q4 es la raíz, Q5 explica la Ganancia Bruta y Q6 converge
 
-    E --> E1["Q4 — ESTRUCTURA P&L Y RATIOS<br/><br/>¿Cuándo y cómo se deteriora la rentabilidad?<br/><b>Margen Neto 1S → 2S:</b> 16,89% → 2,30%<br/><br/><b>Causas:</b> Presión en Costo de Ventas y Logística"]
+    E --> E1["Q4 — ESTRUCTURA P&L Y RATIOS<br/><br/>¿Cuándo y cómo se deteriora la rentabilidad?<br/><b>Margen Neto 1S → 2S:</b> 16,89% → 2,30%<br/><br/><b>Se concentra en:</b> Costo de Ventas (12,07 pp)<br/>y Logística (2,52 pp)"]
 
-    E1 --> E2["Q5 — PVM DE GANANCIA BRUTA<br/><br/>¿Por qué cae la Ganancia Bruta?<br/><b>Δ Ganancia Bruta:</b> −$77,44 M<br/><br/><b>Drivers principales:</b><br/>Costo −$43,35 M (56,0%)<br/>Mezcla −$26,19 M (33,8%)"]
+    E1 --> E2["Q5 — PVM DE GANANCIA BRUTA<br/><br/>¿Por qué cae la Ganancia Bruta?<br/><b>Δ Ganancia Bruta:</b> −$77,44 M<br/><br/><b>Factores principales:</b><br/>Costo −$43,35 M (56,0%)<br/>Mezcla de productos −$26,40 M (34,1%)<br/>Descuentos −$18,20 M (23,5%)<br/>Precio de lista +$18,92 M"]
 
-    E2 --> E4["Q6 — FOTO DEL 2S 2026<br/><br/>¿Qué parte de la cartera pierde plata hoy?<br/><b>31 de 86 segmentos</b> pierden −$13,23 M<br/>23 venden bajo costo · 8 pierden por flete<br/><b>5 productos</b> = 76,6% de la pérdida"]
+    E2 --> E4["Q6 — FOTO DEL 2S 2026<br/><br/>¿Dónde está la pérdida y qué papel juega el flete?<br/><b>31 de 86 segmentos</b> pierden −$13,23 M<br/>Margen bruto 48% · flete 52%<br/><b>5 productos</b> = 76,6% · <b>Online</b> = 84,8%<br/><b>Flete:</b> 1,46% → 3,98% de las ventas"]
 
     %% ==========================================
     %% EFECTO LLAVE ACOSTADA UNIFICADORA
@@ -69,7 +68,6 @@ flowchart TD
 
     style LLAVE fill:#1f2937,stroke:#3b82f6,stroke-width:2px,color:#fff
 ```
-
 ---
 
 ## 🔎 Investigación y Desarrollo
@@ -566,160 +564,6 @@ La consulta se calcula para Total Empresa y para cada canal. Un cliente puede co
 #### 🔹 Puente analítico → Rama de Rentabilidad
 
 Q2 y Q3 cierran la rama comercial: entre 2025 y 2026 se vendió menos y con un ticket más bajo (pedidos con menos unidades y de menor valor por unidad), por volumen y composición de las ventas y no por precios (Q2); además, la base de clientes creció y se retuvo, también dentro de cada canal, pero cada cliente compró con menos frecuencia y por menos valor (Q3). Pero la Ganancia Neta cayó más que las ventas (**−65,58 %** frente a **−38,85 %**, Q1). **La Rama de Rentabilidad (Q4–Q6)** investiga por qué: parte de la estructura del P&L, descompone la caída de la Ganancia Bruta y termina con una foto de qué parte de la cartera pierde plata hoy.
-
-<br>
-</details>
-
-#### ├─ 🔹 Q3 — Ticket Comercial, Estructura del Pedido y Comportamiento de Compra: ¿Por qué cae la facturación por pedido?
-
-<details>
-<summary><strong>Ver desarrollo de Q3</strong></summary>
-
-<br>
-
-#### 🔹 Síntesis ejecutiva
-
-**¿Qué pasó con el ticket?** Entre 2025 y 2026 los pedidos crecieron **4,30 %** (de 1.581 a 1.649), pero las Ventas Netas cayeron **38,85 %**. La explicación está en el **Ticket Comercial**, que bajó **41,37 %** (de $1.033.477 a $605.891): cada pedido pasó a contener menos unidades (**UPT −23,68 %**, de 3,00 a 2,29) y cada unidad generó menos valor (**ASP −23,18 %**, de $344.275 a $264.456). Las ventas son el producto de los tres factores: 1,0430 × 0,7632 × 0,7682 = 0,6115, es decir, −38,85 %.
-
-**¿Cambió el tipo de pedido?** Sí. Los pedidos de una sola unidad pasaron de **27,70 % a 42,15 %** (+14,44 pp) y los de tres o más unidades de **51,17 % a 34,02 %** (−17,15 pp). Pero no fue solo un cambio de composición: el ticket de cada tipo de pedido también cayó (−29,31 % en los de una unidad y −25,17 % en los de tres o más).
-
-**¿La caída se explica por la pérdida de clientes?** No. Los clientes activos subieron de **62 a 99 (+59,68 %)** y la retención fue de **98,39 %**: 61 de los 62 clientes activos en 2025 volvieron a comprar en 2026. Sin embargo, cada cliente realizó menos pedidos: el promedio cayó **34,68 %** (de 25,50 a 16,66) y la mediana **45,83 %** (de 24 a 13). También disminuyó la facturación por cliente (**−61,71 %**). Además, los clientes en su año de alta pasaron de aportar el 53,61 % de las ventas al 31,27 %.
-
-**¿Se repite en ambos canales?** Sí, pero con mecanismos distintos. En **Online** los pedidos crecieron **18,10 %** y su participación subió 9,34 pp (de 70,59 % a 79,93 %), pero el ticket cayó **42,95 %**: la caída de ventas (−32,62 %) viene de pedidos más chicos y de menor valor unitario. En **Físico** cayeron los pedidos (**−28,82 %**) y también el ticket (**−36,75 %**), por lo que sus ventas se contrajeron **54,98 %**.
-
----
-
-#### 🔹 Q3.A — ¿Qué pasó con el ticket? Pedidos × UPT × ASP (2025 vs. 2026)
-
-[Ver Consulta SQL →](./sql_business_analysis/q3a_ticket_comercial.sql)
-
-##### Evolución de los componentes del Ticket Comercial
-
-| Indicador | Total Empresa | Online | Físico |
-| :--- | ---: | ---: | ---: |
-| **Pedidos** | **1.581 → 1.649 (+4,30 %)** | **1.116 → 1.318 (+18,10 %)** | **465 → 331 (−28,82 %)** |
-| Participación en los pedidos | — | 70,59 % → 79,93 % (+9,34 pp) | 29,41 % → 20,07 % (−9,34 pp) |
-| Unidades Totales | 4.746 → 3.778 (−20,40 %) | 3.368 → 3.009 (−10,66 %) | 1.378 → 769 (−44,19 %) |
-| **Unidades por Pedido (UPT)** | **3,00 → 2,29 (−23,68 %)** | **3,02 → 2,28 (−24,35 %)** | **2,96 → 2,32 (−21,60 %)** |
-| **ASP Neto** | **$344.275 → $264.456 (−23,18 %)** | **$349.876 → $263.879 (−24,58 %)** | **$330.584 → $266.716 (−19,32 %)** |
-| **Ticket Comercial** | **$1.033.477 → $605.891 (−41,37 %)** | **$1.055.898 → $602.436 (−42,95 %)** | **$979.667 → $619.651 (−36,75 %)** |
-| Ventas Netas Comerciales | $1.633,9 M → $999,1 M (−38,85 %) | $1.178,38 M → $794,01 M (−32,62 %) | $455,55 M → $205,10 M (−54,98 %) |
-| Tasa de Descuento | 3,0 % → 6,1 % (+3,1 pp) | 2,98 % → 6,04 % (+3,06 pp) | 3,03 % → 6,31 % (+3,29 pp) |
-
-##### Cómo se combinan los componentes (variación 2025 → 2026)
-
-| Variación | Total Empresa | Online | Físico |
-| :--- | ---: | ---: | ---: |
-| Pedidos | +4,30 % | +18,10 % | −28,82 % |
-| × UPT | −23,68 % | −24,35 % | −21,60 % |
-| × ASP Neto | −23,18 % | −24,58 % | −19,32 % |
-| **= Ventas Netas Comerciales** | **−38,85 %** | **−32,62 %** | **−54,98 %** |
-| *Ticket Comercial (UPT × ASP)* | *−41,37 %* | *−42,95 %* | *−36,75 %* |
-
-> **Cómo leer la tabla.** Las ventas se abren en tres factores que se multiplican: *pedidos × UPT × ASP*. Cada variación se pasa a "cuánto queda": −23,68 % es ×0,7632. Total Empresa: 1,0430 × 0,7632 × 0,7682 = 0,6115 (−38,85 %); Online: 1,1810 × 0,7565 × 0,7542 = 0,6738 (−32,62 %); Físico: 0,7118 × 0,7840 × 0,8068 = 0,4502 (−54,98 %). El **Ticket Comercial** es Ventas ÷ Pedidos, o UPT × ASP.
-
-##### Hallazgos Q3.A
-
-- **Los pedidos crecieron, pero las ventas no:** los pedidos subieron 4,30 % mientras las unidades totales cayeron 20,40 % y las Ventas Netas 38,85 %. La caída no viene de tener menos pedidos a nivel empresa, sino de pedidos con menos unidades y de menor valor por unidad.
-- **El ticket cayó por dos componentes de magnitud similar:** UPT −23,68 % y ASP −23,18 %. Ninguno de los dos explica por sí solo la caída del ticket (−41,37 %).
-- **Online y Físico perdieron ventas por mecanismos distintos:** en Online los pedidos crecieron 18,10 % y ganaron 9,34 pp de participación, pero el ticket cayó 42,95 % (UPT −24,35 %, ASP −24,58 %). En Físico se combinaron menos pedidos (−28,82 %) con un ticket menor (−36,75 %; UPT −21,60 %, ASP −19,32 %), y por eso su caída de ventas es la mayor (−54,98 % frente a −32,62 % en Online).
-- **El ASP baja sobre todo por lo que se vende, no por lo que se cobra:** la tasa de descuento subió 3,1 pp (de 3,0 % a 6,1 %) y el ASP bajó 23,18 %, pero esta tabla no permite aislar cuánto corresponde a precios, descuentos o composición. Q2 lo acota: en el puente global, Precio de Lista (+$37,8 M) y Descuentos (−$26,8 M) dejaron un saldo favorable de +$11,0 M, mientras que el valor unitario de la canasta de unidades continuas, a precios netos de 2025, cayó 17,40 % en Online y 11,31 % en Físico (Q2.B). Además, el ASP de las combinaciones continuas cayó **14,75 %** (de ≈$344,5 mil a ≈$293,7 mil), menos que el −23,18 % del total: las 820 unidades de combinaciones nuevas, que generaron $130,5 M, se vendieron a un valor neto promedio de ≈$159,1 mil por unidad y también redujeron el ASP agregado.
-
-> **Nota metodológica:** base `fact_orders`, pedidos entregados. El ASP y el Ticket Comercial usan Ventas Netas Comerciales (antes de devoluciones), la misma base de Q2: las ventas netas ($1.633,9 M y $999,1 M) y las unidades (4.746 y 3.778) coinciden con Q2. La consulta incluye el control `control_vs_items`, que compara las ventas de `fact_orders` con las de `fact_order_items` (entregados y no cancelados) y da 0,00 en las tres filas. Las participaciones son la distribución de los pedidos entre canales; el resto de las métricas se calcula para cada canal por separado.
-
----
-
-#### 🔹 Q3.B — ¿Cambió el tipo de pedido? Estructura del carrito
-
-[Ver Consulta SQL →](./sql_business_analysis/q3b_estructura_carrito.sql)
-
-##### Tamaño y composición del pedido (2025 → 2026)
-
-| Indicador | Total Empresa | Online | Físico |
-| :--- | ---: | ---: | ---: |
-| **Pedidos de 1 unidad** | **27,70 % → 42,15 % (+14,44 pp)** | **26,97 % → 42,19 % (+15,21 pp)** | **29,46 % → 41,99 % (+12,53 pp)** |
-| Pedidos de 2 unidades | 21,13 % → 23,83 % (+2,70 pp) | 21,42 % → 23,82 % (+2,40 pp) | 20,43 % → 23,87 % (+3,44 pp) |
-| **Pedidos de 3 o más unidades** | **51,17 % → 34,02 % (−17,15 pp)** | **51,61 % → 33,99 % (−17,62 pp)** | **50,11 % → 34,14 % (−15,97 pp)** |
-| Pedidos de un solo producto | 45,35 % → 59,07 % (+13,72 pp) | 45,25 % → 59,64 % (+14,38 pp) | 45,59 % → 56,80 % (+11,21 pp) |
-| Unidades por pedido (UPT) | 3,00 → 2,29 (−23,68 %) | 3,02 → 2,28 (−24,35 %) | 2,96 → 2,32 (−21,60 %) |
-| Productos distintos por pedido | 1,87 → 1,61 | 1,88 → 1,60 | 1,82 → 1,65 |
-
-##### Ticket según el tipo de pedido (2025 → 2026)
-
-| Tipo de pedido | Total Empresa | Online | Físico |
-| :--- | ---: | ---: | ---: |
-| **Ticket promedio** | **$1.033.477 → $605.891 (−41,37 %)** | **$1.055.898 → $602.436 (−42,95 %)** | **$979.667 → $619.651 (−36,75 %)** |
-| 1 unidad | $351.588 → $248.535 (−29,31 %) | $355.165 → $241.311 (−32,06 %) | $343.729 → $277.430 (−19,29 %) |
-| 2 unidades | $703.843 → $459.144 (−34,77 %) | $714.264 → $466.399 (−34,70 %) | $677.625 → $430.306 (−36,50 %) |
-| 3 o más unidades | $1.538.750 → $1.151.407 (−25,17 %) | $1.563.834 → $1.145.965 (−26,72 %) | $1.476.738 → $1.172.985 (−20,57 %) |
-
-##### Hallazgos Q3.B
-
-- **El pedido típico se achicó:** los pedidos de una unidad pasaron de 27,70 % a 42,15 % del total (+14,44 pp) y los de tres o más unidades de 51,17 % a 34,02 % (−17,15 pp). Aumentó también el peso de las compras de un solo producto (45,35 % → 59,07 %, +13,72 pp) y los productos distintos por pedido bajaron de 1,87 a 1,61. Es lo que está detrás de la caída del UPT (−23,68 %).
-- **No fue solo un cambio en el tipo de pedido: cada tipo valió menos.** El ticket cayó dentro de cada tramo: −29,31 % en los pedidos de una unidad, −34,77 % en los de dos y −25,17 % en los de tres o más. Incluso un pedido del mismo tamaño pasó a valer menos, lo que es coherente con el menor valor unitario de la canasta que muestra Q2.
-- **El patrón se repite en ambos canales y es más marcado en Online:** en Online los pedidos de una unidad ganaron 15,21 pp y los de tres o más perdieron 17,62 pp (en Físico, +12,53 pp y −15,97 pp). El ticket de los pedidos de una unidad cayó 32,06 % en Online y 19,29 % en Físico.
-
-> **Nota metodológica:** base `fact_order_items`, pedidos entregados y no cancelados (la misma de Q2). Cada pedido se clasifica por la cantidad total de unidades que contiene; "producto" es un `product_id` y un pedido de un solo producto puede tener varias unidades. El ticket por tipo es el promedio de las Ventas Netas de los pedidos de ese tipo. Las variaciones en pp se calculan sobre los valores sin redondear, por lo que al restar los porcentajes mostrados pueden aparecer diferencias de un centésimo; los pp del tramo de 2 unidades y las variaciones de su ticket se calculan con los valores mostrados.
-
----
-
-#### 🔹 Q3.C — ¿Quién compra? Clientes, frecuencia y retención
-
-[Ver Consulta SQL →](./sql_business_analysis/q3c_clientes_frecuencia.sql)
-
-##### Base de clientes y retención
-
-| Indicador | 2025 | 2026 | Variación |
-| :--- | ---: | ---: | ---: |
-| **Clientes activos** | **62** | **99** | **+59,68 %** |
-| Nuevos (primera compra en el año) | 33 | 37 | +12,12 % |
-| Recurrentes (primera compra en un año anterior) | 29 | 62 | +113,79 % |
-| Clientes activos del año anterior | 30 | 62 | — |
-| Vuelven a comprar | 29 | 61 | — |
-| Perdidos | 1 | 1 | — |
-| Reactivados (recurrentes que no compraron el año anterior) | 0 | 1 | — |
-| **Retención** | **96,67 %** | **98,39 %** | **+1,72 pp** |
-
-##### Frecuencia, ticket y facturación por cliente
-
-| Indicador | 2025 | 2026 | Variación |
-| :--- | ---: | ---: | ---: |
-| Clientes activos | 62 | 99 | +59,68 % |
-| **Pedidos por cliente (promedio)** | **25,50** | **16,66** | **−34,68 %** |
-| **Mediana de pedidos por cliente** | **24** | **13** | **−45,83 %** |
-| **Ticket Comercial** | **$1.033.477** | **$605.891** | **−41,37 %** |
-| **Facturación por cliente** | **$26.353.672** | **$10.092.070** | **−61,71 %** |
-| Pedidos | 1.581 | 1.649 | +4,30 % |
-| Ventas Netas | $1.633,9 M | $999,1 M | −38,85 % |
-
-##### Clientes nuevos y recurrentes
-
-| Indicador | Nuevos 2025 | Nuevos 2026 | Recurrentes 2025 | Recurrentes 2026 |
-| :--- | ---: | ---: | ---: | ---: |
-| Clientes | 33 | 37 | 29 | 62 |
-| Pedidos | 849 | 616 | 732 | 1.033 |
-| Pedidos por cliente | 25,73 | 16,65 | 25,24 | 16,66 |
-| Ticket Comercial | $1.031.742 | $507.182 | $1.035.490 | $664.754 |
-| Ventas Netas | $875,9 M | $312,4 M | $758,0 M | $686,7 M |
-| Participación en las ventas | 53,61 % | 31,27 % | 46,39 % | 68,73 % |
-
-> **Cómo leer la tabla de frecuencia.** Las ventas se abren en *clientes activos × pedidos por cliente × ticket*: 1,5968 × 0,6532 × 0,5863 = 0,6115 (−38,85 %). Y como el ticket es UPT × ASP, la cadena completa es *clientes × pedidos por cliente × UPT × ASP*: **+59,68 % × −34,68 % × −23,68 % × −23,18 %**.
-
-##### Hallazgos Q3.C
-
-- **La base de clientes creció y la retención fue alta:** los activos pasaron de 62 a 99 (+59,68 %) y la retención fue de 98,39 % (96,67 % en 2025): de los 62 clientes activos en 2025, 61 compraron en 2026. Hubo un cliente perdido y un cliente reactivado. Los recurrentes se duplicaron con creces (de 29 a 62) y los nuevos aumentaron de 33 a 37. Por lo tanto, la caída de ventas no se explica por una reducción de la base activa de clientes.
-- **La frecuencia de compra cayó, y la mediana muestra un deterioro aún mayor que el promedio:** los pedidos por cliente descendieron 34,68 % (de 25,50 a 16,66), mientras que la mediana bajó 45,83 % (de 24 a 13). La mediana representa al cliente típico y cayó más que el promedio: la menor frecuencia es generalizada y no se debe a unos pocos clientes. En 2026 el promedio quedó por encima de la mediana (16,66 frente a 13), lo que sugiere que algunos clientes con frecuencias relativamente altas sostienen el promedio y moderan la caída que este refleja.
-- **Cada cliente también compró por un menor valor:** el Ticket Comercial cayó 41,37 %, por lo que la facturación promedio por cliente se redujo **61,71 %** (de $26.353.672 a $10.092.070). Como los clientes activos crecieron 59,68 % y los pedidos solo 4,30 %, la expansión de la base no alcanzó para compensar la menor frecuencia y el menor valor de cada pedido.
-- **La frecuencia cayó tanto en clientes nuevos como recurrentes:** los nuevos realizaron 16,65 pedidos por cliente en 2026, frente a 25,73 en 2025 (−35,29 %). Los recurrentes pasaron de 25,24 a 16,66 (−33,99 %). El ticket cayó en ambos grupos, más en los nuevos (−50,84 %) que en los recurrentes (−35,80 %).
-- **Cambió el peso de cada grupo en las ventas:** los clientes en su año de alta aportaron $875,9 M en 2025 (53,61 %) y $312,4 M en 2026 (31,27 %): −$563,5 M (−64,33 %), el 88,77 % de la caída total de ventas. Los recurrentes pasaron de $758,0 M a $686,7 M (−$71,3 M, −9,40 %), pese a que su cantidad se duplicó con creces. Los grupos no son las mismas personas en ambos años: la tabla compara cada grupo en su año, y no indica por qué cada grupo compró menos.
-
-> **Nota metodológica:** base `fact_order_items`, pedidos entregados y no cancelados (la misma de Q2 y Q3.B); las ventas netas y los pedidos coinciden con Q3.A ($1.633,9 M y $999,1 M; 1.581 y 1.649 pedidos). Un cliente es **activo** si compró al menos una vez en el año; **nuevo** si su primera compra del historial es de ese año, y **recurrente** si fue de un año anterior (no implica que haya comprado el año inmediato anterior). La fecha de alta se determina con todo el historial disponible, que comienza en 2024. **Retención** = clientes activos del año anterior que vuelven a comprar ÷ clientes activos del año anterior. **Reactivado** = recurrente que no estaba activo el año anterior, por lo que recurrentes = vuelven a comprar + reactivados (62 = 61 + 1 en 2026). Los pedidos por cliente se calculan sobre los clientes activos de cada año. La **mediana de pedidos por cliente** es el valor central de la cantidad de pedidos de cada cliente activo en el año; complementa al promedio porque la distribución es asimétrica.
-
----
-
-#### 🔹 Puente analítico → Rama de Rentabilidad
-
-Q2 y Q3 cierran la rama comercial: entre 2025 y 2026 se vendió menos y con un ticket más bajo (pedidos con menos unidades y de menor valor por unidad), por volumen y composición de las ventas y no por precios (Q2); además, la base de clientes creció y se retuvo, pero cada cliente compró con menos frecuencia y por menos valor (Q3). Pero la Ganancia Neta cayó más que las ventas (**−65,58 %** frente a **−38,85 %**, Q1). **La Rama de Rentabilidad (Q4–Q6)** investiga por qué: parte de la estructura del P&L, descompone la caída de la Ganancia Bruta y termina con una foto de qué parte de la cartera pierde plata hoy.
 
 <br>
 </details>
@@ -1537,7 +1381,63 @@ Q6 cierra la rama de Rentabilidad. Q4 mostró que el margen neto cayó de 16,89%
 <br>
 </details>
 
+---
 
+## 🎯 Conclusiones Generales
+
+### Lectura integrada
+
+La investigación muestra **dos problemas distintos, medidos en momentos distintos, que se suman**:
+
+1. **Un problema de escala (2025 → 2026).** Se vendió menos por **menos volumen y una mezcla hacia productos de menor valor**, no por precios. Los pedidos crecieron, pero con menos unidades y menos valor por unidad.
+2. **Un problema de margen (1S → 2S de 2026).** Con las unidades continuas estables, el margen bruto pasó de 18,35% a 6,28%: el **costo unitario subió en todos los segmentos continuos** y el precio neto no lo acompañó, porque el aumento de lista fue absorbido por descuentos más altos.
+
+Los dos se refuerzan: menos escala sobre un margen que además se comprimió produce la caída de la Ganancia Neta (−65,58%), mayor que la de las ventas (−41,22%).
+
+### Hallazgos consolidados
+
+| Pregunta | Respuesta | Dónde se ve |
+| :--- | :--- | :--- |
+| **¿Qué pasó?** | Ventas Netas −38,85% (Netas Finales −41,22%) y Ganancia Neta −65,58%. Margen bruto 19,63% → 13,44%; margen neto 18,71% → 10,96%. Las devoluciones pasaron de 3,28% a 7,03% de las ventas. | Q1 |
+| **¿Por qué se vendió menos?** | Δ −$634,8 M: volumen −$614,9 M y mezcla de productos −$166,2 M; las combinaciones nuevas aportaron +$130,5 M. Precio de lista (+$37,8 M) y descuentos (−$26,8 M) dejan +$11,0 M. TV y Video explica el 68,43% de la caída; Online el 60,55% y Físico el 39,45%. | Q2 |
+| **¿Por qué cae el ticket?** | Ticket −41,37% = UPT −23,68% × ASP −23,18%. Los pedidos de una unidad pasaron de 27,70% a 42,15%, y el ticket cayó dentro de cada tamaño de pedido. | Q3.A–B |
+| **¿Faltan clientes?** | No: 62 → 99 activos y retención de 98,39% (61 de 62). Cayó la frecuencia: pedidos por cliente −34,68% (mediana −45,83%), más en Físico (−53,15%) que en Online (−24,51%), y la facturación por cliente −61,71%. | Q3.C |
+| **¿Cuándo se deterioró la rentabilidad?** | En el 2S: margen bruto 18,35% → 6,28% y margen neto 16,89% → 2,30%. De la compresión de margen de 2026 contra 2025, el 88% ($50,42 M de $57,48 M) corresponde al 2S. | Q4, Q5 |
+| **¿Qué explica la caída de la Ganancia Bruta?** | Δ −$77,44 M: costo −$43,35 M (55,99%), mezcla de productos −$26,40 M (34,11%), descuentos −$18,20 M (23,51%), precio de lista +$18,92 M. El volumen casi no pesa (−$0,34 M). Like-for-Like: costo unitario +15,48% (en los 78 segmentos), precio de lista +5,43%, tasa de descuento 4,09% → 8,84%, precio neto +0,21%. | Q5 |
+| **¿Dónde está la pérdida hoy?** | 31 de 86 segmentos (36%), −$13,23 M contra +$8,67 M de la empresa; los otros 55 ganan $21,91 M. Seis segmentos explican el 71%, cinco productos el 76,6% y Online el 84,8%. Audio y TV y Video reúnen el 65%. | Q6.A–C |
+| **¿Qué papel juega el flete?** | Pasó de 1,46% a 3,98% de las ventas ($8,06 M → $15,04 M) y explica 2,52 de los 14,59 pp de caída del margen neto (17%); el margen bruto explica 12,07 pp (83%). Pesa más donde el ticket es más bajo (Accesorios Online: 10,32% de las ventas). | Q6.D |
+
+### Cómo se conectan las ramas
+
+* **TV y Video es el hilo común.** Explica el 68,43% de la caída de ventas (Q2) y el 53,08% de la caída de Ganancia Bruta, con un margen que pasó de 15,50% a 0,12% (Q5); en el 2S es una de las dos categorías que cierran en pérdida (Q6). TCL Monitor TV 19 es el tercer producto de la caída de Ganancia Bruta en Q5 y el primero de la pérdida crítica en Q6.
+* **La caída de unidades y la caída de margen son dos lecturas de la misma composición.** En Q2 la mezcla de productos resta $166,2 M; en Q5, los 15 productos de mayor margen por unidad perdieron el 23,85% de sus unidades y explican −$26,28 M de los −$26,53 M de unidades y composición. Se vendió proporcionalmente menos de lo que más margen deja.
+* **Q2 y Q5 no se contradicen sobre el volumen.** Q2 compara 2025 con 2026 y encuentra que el volumen es el principal driver de la caída de ventas; Q5 compara el 1S con el 2S de 2026, donde las unidades continuas casi no se movieron (−0,36%) y el volumen no es parte del problema. La pérdida de escala ya estaba en el nivel de 2026; lo que se agravó en el 2S fue el margen.
+* **Crecer en unidades no alcanzó para sostener la ganancia.** Audio ganó unidades (Q5) y ventas Online por combinaciones nuevas (Q2), pero su margen cayó de 22,02% a 6,90% y 6 de sus 15 segmentos son críticos (−$4,47 M, Q6). Los dos lanzamientos del 2S con margen negativo suman −$3,60 M (27% de la pérdida crítica).
+* **Los mismos productos aparecen en tres análisis.** TCL Monitor TV 19, Edifier Auriculares 32, Anker Hub USB 36 y Liliana Ventilador 47 están entre los productos que venden por debajo del costo en Q5.D.6 y entre los que más pierden en Q6.C. Por eso la lectura por producto no depende de una sola consulta.
+* **Hay una identidad que cierra el recorrido.** La caída del margen neto de 14,59 pp entre semestres es exactamente 12,07 pp de margen bruto (Q5) más 2,52 pp de flete (Q6).
+
+### Recomendaciones estratégicas
+
+Se ordenan de lo que corta la pérdida con evidencia más directa a lo estructural. Son decisiones a validar: el análisis ubica el problema, pero **no mide cómo reaccionaría la demanda** ante cambios de precio, descuento o envío.
+
+| # | Acción | Qué la respalda | Cómo medirla |
+| :-: | :--- | :--- | :--- |
+| **1** | **Corregir los cinco productos que concentran la pérdida** (TCL Monitor TV 19, Edifier Auriculares 32, Anker Hub USB 36, Liliana Ventilador 47, Edifier Auriculares 29). Para cada uno decidir entre ajustar precio o descuento, renegociar costo, restringir el canal o discontinuar; como referencia mínima, un precio que cubra costo más flete. | Concentran el 76,6% de la pérdida crítica (≈ $10,1 M, derivado de 76,6% × $13,23 M), más que la Ganancia Neta total del 2S (+$8,67 M). Online reúne el 84,8% (Q6.C). | Ganancia Neta por segmento; que dejen de estar en C1 o C2. |
+| **2** | **Poner un piso de margen a los lanzamientos.** No habilitar un producto-canal nuevo si su margen bruto esperado no cubre costo más flete, y revisar el margen real apenas haya las primeras ventas. | Edifier Auriculares 32 y Dell Teclado 3 entraron con margen bruto negativo (−9,03% y −18,39%) y restan −$3,60 M (Q5.D.6, Q6.C). | Porcentaje de lanzamientos con margen neto ≥ 0 en su primer semestre. |
+| **3** | **Trasladar el costo al precio y ordenar los descuentos.** Revisar precios por categoría, empezando por TV y Video, Computación y Audio (84,2% de la caída de Ganancia Bruta); fijar topes de descuento por producto-canal; y averiguar el origen del aumento de costo (proveedor, tipo de cambio, mezcla de compra), que el dataset no muestra. | Costo +15,48% contra precio neto +0,21% (brecha de 15,27 pp, entre 12,27 y 17,73 pp según categoría). La tasa de descuento subió de 4,09% a 8,84% y neutralizó la suba de lista (Q5.B–C). | Brecha costo − precio neto, tasa de descuento y margen bruto del 2S. |
+| **4** | **Rediseñar el envío Online de ticket bajo:** monto mínimo para envío sin cargo, cargo parcial en tickets bajos o incentivos a pedidos con más unidades. Antes, separar cuánto del aumento es tarifa y cuánto es ticket más bajo (Q6 solo muestra el flete por unidad del 2S). | Flete Online de 1,85% a 5,01% de las ventas; 10,32% en Accesorios y 8,90% en Hogar, contra 1,47% en TV y Video (Q6.D). Los pedidos de una unidad subieron de 27,70% a 42,15% (Q3.B). 8 segmentos tienen margen bruto positivo que el flete supera (C2). | Peso del flete Online, cantidad de segmentos en C2 y UPT. |
+| **5** | **Recuperar frecuencia y tamaño de pedido en los clientes actuales, antes que sumar clientes.** Empezar por Físico y por las categorías de ticket alto. | La base no es el cuello de botella (62 → 99, retención de 98,39%); sí lo son la frecuencia (−34,68%; Físico −53,15%) y el valor por pedido (Q3.C). | Pedidos por cliente (hoy 16,66), UPT (2,29) y facturación por cliente. |
+| **6** | **Seguir la cartera por cuadrantes y por concentración**, con la hoja de Q6 del tablero: segmentos críticos, flete sobre ventas, margen bruto, tasa de devolución y peso de TV y Video. Definir una alerta cuando un segmento entre en C1 o C2. | El 36% de los segmentos pierde y la pérdida se esconde en promedios de categoría (Audio cierra en +$3,05 M con 6 segmentos críticos). 23 de los 27 segmentos críticos que ya existían tenían margen neto positivo en el 1S (Q6.B–C). | Cantidad de segmentos críticos (hoy 31 de 86) y pérdida crítica (hoy −$13,23 M). |
+
+### Límites de lectura
+
+* **Describe qué pasó y dónde, no por qué.** No hay datos sobre el origen del aumento del costo, la razón de los descuentos ni la demanda; las recomendaciones 3 y 4 piden justamente esa verificación.
+* **Q6 es una foto de un semestre.** Muestra dónde está la pérdida en el 2S, no si seguirá, y no separa cuánto del deterioro de cada segmento es precio y cuánto es costo.
+* **El flete es un reparto, no un dato por unidad.** Se asigna a cada producto en proporción a su valor neto de descuentos, no se reduce por devoluciones, y Físico no tiene flete por construcción del dataset.
+* **Los cuadrantes dependen de sus umbrales** (Ganancia Bruta < 0, Ganancia Neta < 0, margen neto 10%) y se calculan sobre los segmentos que vendieron en el 2S (86), no sobre los 78 continuos de Q5.
+* **Las bases difieren entre ramas.** Q2–Q3 usan Ventas Netas (antes de devoluciones) y Q4–Q6 Ventas Netas Finales; por eso las unidades y ventas de Q5 y Q6 no se comparan directamente con las de Q2.
+* **Las comparaciones por grupo no siguen a las mismas personas.** Que los clientes en su año de alta expliquen el 88,77% de la caída de ventas (Q3.C) describe cómo se reparte la caída, no por qué esos clientes compraron menos.
+* **Es un dataset ficticio.** Sirve para demostrar el método, el rigor de cada puente y la trazabilidad de cada cifra, no para extraer conclusiones sobre un negocio real.
 
 
 
