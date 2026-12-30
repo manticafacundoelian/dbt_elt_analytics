@@ -12,7 +12,7 @@ Identificar las causas raíz de la caída de facturación y, sobre todo, de la r
 
 ---
 
-### 🔄 Flujo de los Datos Completo (Arquitectura Pipeline)
+## 🔄 Flujo de los Datos Completo (Arquitectura Pipeline)
 
 ```mermaid
 flowchart LR
@@ -42,7 +42,7 @@ flowchart LR
 
 ---
 
-### 🗺️ Índice
+## 🗺️ Índice
 - [Problema de Negocio](#-problema-de-negocio)
 - [Hallazgos del Análisis en Power BI](#-hallazgos-del-análisis-en-power-bi)
 - [Recomendaciones Estratégicas](#-recomendaciones-estratégicas-basadas-en-evidencia)
