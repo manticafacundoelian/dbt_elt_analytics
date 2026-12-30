@@ -1,4 +1,4 @@
-# Reporte Power BI | Retail de tecnología
+# 📊 Reporte Power BI | Retail de tecnología
 
 Este reporte forma parte de un proyecto analítico End-to-End que se puede ver completo en el [repositorio de GitHub](https://github.com/manticafacundoelian/dbt_elt_analytics).
 
